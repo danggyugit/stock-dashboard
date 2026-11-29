@@ -54,6 +54,28 @@ def _score_momentum_12m(df: pd.DataFrame) -> pd.Series:
     return df["ret_12m"]
 
 
+def _score_momentum_1m(df: pd.DataFrame) -> pd.Series:
+    return df["ret_1m"]
+
+
+def _score_momentum_3m(df: pd.DataFrame) -> pd.Series:
+    return df["ret_3m"]
+
+
+def _score_momentum_6m(df: pd.DataFrame) -> pd.Series:
+    return df["ret_6m"]
+
+
+def _score_momentum_3_1m(df: pd.DataFrame) -> pd.Series:
+    # 3-month return excluding the most recent month (same convention as 12-1)
+    return df["ret_3m"] - df["ret_1m"]
+
+
+def _score_momentum_6_1m(df: pd.DataFrame) -> pd.Series:
+    # 6-month return excluding the most recent month (same convention as 12-1)
+    return df["ret_6m"] - df["ret_1m"]
+
+
 def _score_momentum_3_12m(df: pd.DataFrame) -> pd.Series:
     # Jegadeesh-Titman style: 12-month return excluding the most recent month
     return df["ret_12m"] - df["ret_1m"]
@@ -220,12 +242,72 @@ STRATEGIES: dict[str, Strategy] = {
         long_description=(
             "최근 12개월 동안 가장 많이 오른 종목을 보유하는 전략입니다. "
             "단기 평균회귀(t-1월)를 포함한 원시 12개월 수익률 기준. "
-            "최근 1개월을 제외하는 Jegadeesh-Titman 방식은 '3-12개월 모멘텀' 전략을 사용하세요."
+            "최근 1개월을 제외하는 Jegadeesh-Titman 방식은 '12-1개월 모멘텀' 전략을 사용하세요."
         ),
         category="price",
         has_lookahead=False,
         rank_fn=_score_momentum_12m,
         requires=["ret_12m"],
+    ),
+    "momentum_1m": Strategy(
+        key="momentum_1m",
+        name="1개월 모멘텀",
+        short_description="지난 1개월 수익률 상위 종목",
+        long_description=(
+            "최근 1개월 동안 가장 많이 오른 종목을 보유합니다. 초단기 추세를 따르지만 1개월 구간은 단기 반전 경향이 강해 회전율과 변동성이 큽니다."
+        ),
+        category="price",
+        has_lookahead=False,
+        rank_fn=_score_momentum_1m,
+        requires=["ret_1m"],
+    ),
+    "momentum_3m": Strategy(
+        key="momentum_3m",
+        name="3개월 모멘텀",
+        short_description="지난 3개월 수익률 상위 종목",
+        long_description=(
+            "최근 3개월 동안 가장 많이 오른 종목을 보유합니다. 스크리너 RS의 기준 기간과 같은 단기 모멘텀입니다."
+        ),
+        category="price",
+        has_lookahead=False,
+        rank_fn=_score_momentum_3m,
+        requires=["ret_3m"],
+    ),
+    "momentum_6m": Strategy(
+        key="momentum_6m",
+        name="6개월 모멘텀",
+        short_description="지난 6개월 수익률 상위 종목",
+        long_description=(
+            "최근 6개월 동안 가장 많이 오른 종목을 보유합니다. 12개월보다 추세 전환에 빠르게 반응하는 중기 모멘텀입니다."
+        ),
+        category="price",
+        has_lookahead=False,
+        rank_fn=_score_momentum_6m,
+        requires=["ret_6m"],
+    ),
+    "momentum_3_1m": Strategy(
+        key="momentum_3_1m",
+        name="3-1개월 모멘텀",
+        short_description="최근 1개월을 뺀 3개월 수익률 상위 (단기 반전 제거)",
+        long_description=(
+            "3개월 수익률에서 최근 1개월을 제외해 2개월 전부터 1개월 전까지의 상승을 봅니다. 최근 1개월의 단기 반전을 걸러낸 단기 모멘텀입니다."
+        ),
+        category="price",
+        has_lookahead=False,
+        rank_fn=_score_momentum_3_1m,
+        requires=["ret_3m", "ret_1m"],
+    ),
+    "momentum_6_1m": Strategy(
+        key="momentum_6_1m",
+        name="6-1개월 모멘텀",
+        short_description="최근 1개월을 뺀 6개월 수익률 상위 (단기 반전 제거)",
+        long_description=(
+            "6개월 수익률에서 최근 1개월을 제외해 5개월 전부터 1개월 전까지의 상승을 봅니다. 12-1개월 모멘텀의 짧은 버전입니다."
+        ),
+        category="price",
+        has_lookahead=False,
+        rank_fn=_score_momentum_6_1m,
+        requires=["ret_6m", "ret_1m"],
     ),
     "momentum_3_12m": Strategy(
         key="momentum_3_12m",
