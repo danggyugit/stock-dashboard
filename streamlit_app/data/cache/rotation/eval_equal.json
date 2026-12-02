@@ -53247,23 +53247,23 @@
         "today_picks": [
           "IRM",
           "HPP",
+          "MPT",
           "RC",
-          "GPMT",
-          "MPT"
+          "GPMT"
         ],
-        "picks_at": "2026-12-01T00:00:00"
+        "picks_at": "2026-12-02T00:00:00"
       },
       {
         "sector": "mat",
         "score": 0.021000281940356302,
         "today_picks": [
           "KALU",
+          "CENX",
           "CNL",
-          "FCX",
-          "HL",
-          "CDE"
+          "CDE",
+          "HL"
         ],
-        "picks_at": "2026-12-01T00:00:00"
+        "picks_at": "2026-12-02T00:00:00"
       },
       {
         "sector": "hc",
@@ -53272,34 +53272,34 @@
           "CHRS",
           "ORGO",
           "WW",
-          "POM",
-          "QDEL"
+          "QDEL",
+          "POM"
         ],
-        "picks_at": "2026-12-01T00:00:00"
+        "picks_at": "2026-12-02T00:00:00"
       },
       {
         "sector": "it",
         "score": 0.0038523695697585403,
         "today_picks": [
-          "AAOI",
+          "VSAT",
           "AOSL",
           "MXL",
-          "VSAT",
-          "APPS"
+          "CRNC",
+          "AAOI"
         ],
-        "picks_at": "2026-12-01T00:00:00"
+        "picks_at": "2026-12-02T00:00:00"
       },
       {
         "sector": "fin",
         "score": -0.06782383836714867,
         "today_picks": [
           "RELY",
-          "SLQT",
-          "XYZ",
+          "DAVE",
           "COIN",
-          "DAVE"
+          "SLQT",
+          "EHTH"
         ],
-        "picks_at": "2026-12-01T00:00:00"
+        "picks_at": "2026-12-02T00:00:00"
       }
     ],
     "mom_3m": [
@@ -53310,34 +53310,34 @@
           "CHRS",
           "ORGO",
           "WW",
-          "POM",
-          "QDEL"
+          "QDEL",
+          "POM"
         ],
-        "picks_at": "2026-12-01T00:00:00"
+        "picks_at": "2026-12-02T00:00:00"
       },
       {
         "sector": "mat",
         "score": 0.014663388607805361,
         "today_picks": [
           "KALU",
+          "CENX",
           "CNL",
-          "FCX",
-          "HL",
-          "CDE"
+          "CDE",
+          "HL"
         ],
-        "picks_at": "2026-12-01T00:00:00"
+        "picks_at": "2026-12-02T00:00:00"
       },
       {
         "sector": "staples",
         "score": 0.01126552335136477,
         "today_picks": [
-          "APEI",
-          "GO",
           "FLO",
           "ANDE",
-          "FRPT"
+          "GO",
+          "APEI",
+          "EL"
         ],
-        "picks_at": "2026-12-01T00:00:00"
+        "picks_at": "2026-12-02T00:00:00"
       },
       {
         "sector": "re",
@@ -53345,23 +53345,23 @@
         "today_picks": [
           "IRM",
           "HPP",
+          "MPT",
           "RC",
-          "GPMT",
-          "MPT"
+          "GPMT"
         ],
-        "picks_at": "2026-12-01T00:00:00"
+        "picks_at": "2026-12-02T00:00:00"
       },
       {
         "sector": "fin",
         "score": -0.01618833783932694,
         "today_picks": [
           "RELY",
-          "SLQT",
-          "XYZ",
+          "DAVE",
           "COIN",
-          "DAVE"
+          "SLQT",
+          "EHTH"
         ],
-        "picks_at": "2026-12-01T00:00:00"
+        "picks_at": "2026-12-02T00:00:00"
       }
     ],
     "conf": [
@@ -53370,12 +53370,12 @@
         "score": 1.0,
         "today_picks": [
           "KALU",
+          "CENX",
           "CNL",
-          "FCX",
-          "HL",
-          "CDE"
+          "CDE",
+          "HL"
         ],
-        "picks_at": "2026-12-01T00:00:00"
+        "picks_at": "2026-12-02T00:00:00"
       },
       {
         "sector": "re",
@@ -53383,11 +53383,11 @@
         "today_picks": [
           "IRM",
           "HPP",
+          "MPT",
           "RC",
-          "GPMT",
-          "MPT"
+          "GPMT"
         ],
-        "picks_at": "2026-12-01T00:00:00"
+        "picks_at": "2026-12-02T00:00:00"
       },
       {
         "sector": "hc",
@@ -53396,36 +53396,36 @@
           "CHRS",
           "ORGO",
           "WW",
-          "POM",
-          "QDEL"
+          "QDEL",
+          "POM"
         ],
-        "picks_at": "2026-12-01T00:00:00"
+        "picks_at": "2026-12-02T00:00:00"
       },
       {
         "sector": "fin",
         "score": 0.4,
         "today_picks": [
           "RELY",
-          "SLQT",
-          "XYZ",
+          "DAVE",
           "COIN",
-          "DAVE"
+          "SLQT",
+          "EHTH"
         ],
-        "picks_at": "2026-12-01T00:00:00"
+        "picks_at": "2026-12-02T00:00:00"
       },
       {
         "sector": "cs",
         "score": 0.4,
         "today_picks": [
-          "ECHO",
-          "GOOGL",
-          "SSP",
           "GOOG",
+          "GOOGL",
+          "ECHO",
+          "SSP",
           "META"
         ],
-        "picks_at": "2026-12-01T00:00:00"
+        "picks_at": "2026-12-02T00:00:00"
       }
     ]
   },
-  "updated_at": "2026-12-01T01:30:07.182245+00:00"
+  "updated_at": "2026-12-02T01:30:08.350402+00:00"
 }
