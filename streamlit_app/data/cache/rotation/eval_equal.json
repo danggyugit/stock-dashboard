@@ -53251,7 +53251,7 @@
           "RC",
           "GPMT"
         ],
-        "picks_at": "2026-12-02T00:00:00"
+        "picks_at": "2026-12-03T00:00:00"
       },
       {
         "sector": "mat",
@@ -53259,11 +53259,11 @@
         "today_picks": [
           "KALU",
           "CENX",
+          "FCX",
           "CNL",
-          "CDE",
-          "HL"
+          "CDE"
         ],
-        "picks_at": "2026-12-02T00:00:00"
+        "picks_at": "2026-12-03T00:00:00"
       },
       {
         "sector": "hc",
@@ -53271,23 +53271,23 @@
         "today_picks": [
           "CHRS",
           "ORGO",
-          "WW",
+          "POM",
           "QDEL",
-          "POM"
+          "WW"
         ],
-        "picks_at": "2026-12-02T00:00:00"
+        "picks_at": "2026-12-03T00:00:00"
       },
       {
         "sector": "it",
         "score": 0.0038523695697585403,
         "today_picks": [
           "VSAT",
+          "COHU",
+          "AAOI",
           "AOSL",
-          "MXL",
-          "CRNC",
-          "AAOI"
+          "MXL"
         ],
-        "picks_at": "2026-12-02T00:00:00"
+        "picks_at": "2026-12-03T00:00:00"
       },
       {
         "sector": "fin",
@@ -53299,7 +53299,7 @@
           "SLQT",
           "EHTH"
         ],
-        "picks_at": "2026-12-02T00:00:00"
+        "picks_at": "2026-12-03T00:00:00"
       }
     ],
     "mom_3m": [
@@ -53309,11 +53309,11 @@
         "today_picks": [
           "CHRS",
           "ORGO",
-          "WW",
+          "POM",
           "QDEL",
-          "POM"
+          "WW"
         ],
-        "picks_at": "2026-12-02T00:00:00"
+        "picks_at": "2026-12-03T00:00:00"
       },
       {
         "sector": "mat",
@@ -53321,23 +53321,23 @@
         "today_picks": [
           "KALU",
           "CENX",
+          "FCX",
           "CNL",
-          "CDE",
-          "HL"
+          "CDE"
         ],
-        "picks_at": "2026-12-02T00:00:00"
+        "picks_at": "2026-12-03T00:00:00"
       },
       {
         "sector": "staples",
         "score": 0.01126552335136477,
         "today_picks": [
-          "FLO",
-          "ANDE",
           "GO",
+          "ANDE",
           "APEI",
+          "FLO",
           "EL"
         ],
-        "picks_at": "2026-12-02T00:00:00"
+        "picks_at": "2026-12-03T00:00:00"
       },
       {
         "sector": "re",
@@ -53349,7 +53349,7 @@
           "RC",
           "GPMT"
         ],
-        "picks_at": "2026-12-02T00:00:00"
+        "picks_at": "2026-12-03T00:00:00"
       },
       {
         "sector": "fin",
@@ -53361,7 +53361,7 @@
           "SLQT",
           "EHTH"
         ],
-        "picks_at": "2026-12-02T00:00:00"
+        "picks_at": "2026-12-03T00:00:00"
       }
     ],
     "conf": [
@@ -53371,11 +53371,11 @@
         "today_picks": [
           "KALU",
           "CENX",
+          "FCX",
           "CNL",
-          "CDE",
-          "HL"
+          "CDE"
         ],
-        "picks_at": "2026-12-02T00:00:00"
+        "picks_at": "2026-12-03T00:00:00"
       },
       {
         "sector": "re",
@@ -53387,7 +53387,7 @@
           "RC",
           "GPMT"
         ],
-        "picks_at": "2026-12-02T00:00:00"
+        "picks_at": "2026-12-03T00:00:00"
       },
       {
         "sector": "hc",
@@ -53395,11 +53395,11 @@
         "today_picks": [
           "CHRS",
           "ORGO",
-          "WW",
+          "POM",
           "QDEL",
-          "POM"
+          "WW"
         ],
-        "picks_at": "2026-12-02T00:00:00"
+        "picks_at": "2026-12-03T00:00:00"
       },
       {
         "sector": "fin",
@@ -53411,21 +53411,21 @@
           "SLQT",
           "EHTH"
         ],
-        "picks_at": "2026-12-02T00:00:00"
+        "picks_at": "2026-12-03T00:00:00"
       },
       {
         "sector": "cs",
         "score": 0.4,
         "today_picks": [
-          "GOOG",
           "GOOGL",
+          "GOOG",
           "ECHO",
-          "SSP",
-          "META"
+          "PINS",
+          "SSP"
         ],
-        "picks_at": "2026-12-02T00:00:00"
+        "picks_at": "2026-12-03T00:00:00"
       }
     ]
   },
-  "updated_at": "2026-12-02T01:30:08.350402+00:00"
+  "updated_at": "2026-12-03T01:30:05.026027+00:00"
 }

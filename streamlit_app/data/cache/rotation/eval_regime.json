@@ -53251,19 +53251,19 @@
           "RC",
           "GPMT"
         ],
-        "picks_at": "2026-12-02T00:00:00"
+        "picks_at": "2026-12-03T00:00:00"
       },
       {
         "sector": "it",
         "score": 0.0032985161805478835,
         "today_picks": [
           "VSAT",
+          "COHU",
+          "AAOI",
           "AOSL",
-          "MXL",
-          "CRNC",
-          "AAOI"
+          "MXL"
         ],
-        "picks_at": "2026-12-02T00:00:00"
+        "picks_at": "2026-12-03T00:00:00"
       },
       {
         "sector": "mat",
@@ -53271,11 +53271,11 @@
         "today_picks": [
           "KALU",
           "CENX",
+          "FCX",
           "CNL",
-          "CDE",
-          "HL"
+          "CDE"
         ],
-        "picks_at": "2026-12-02T00:00:00"
+        "picks_at": "2026-12-03T00:00:00"
       },
       {
         "sector": "hc",
@@ -53283,11 +53283,11 @@
         "today_picks": [
           "CHRS",
           "ORGO",
-          "WW",
+          "POM",
           "QDEL",
-          "POM"
+          "WW"
         ],
-        "picks_at": "2026-12-02T00:00:00"
+        "picks_at": "2026-12-03T00:00:00"
       },
       {
         "sector": "fin",
@@ -53299,7 +53299,7 @@
           "SLQT",
           "EHTH"
         ],
-        "picks_at": "2026-12-02T00:00:00"
+        "picks_at": "2026-12-03T00:00:00"
       }
     ],
     "mom_3m": [
@@ -53309,23 +53309,23 @@
         "today_picks": [
           "CHRS",
           "ORGO",
-          "WW",
+          "POM",
           "QDEL",
-          "POM"
+          "WW"
         ],
-        "picks_at": "2026-12-02T00:00:00"
+        "picks_at": "2026-12-03T00:00:00"
       },
       {
         "sector": "staples",
         "score": 0.026008395610428003,
         "today_picks": [
-          "FLO",
-          "ANDE",
           "GO",
+          "ANDE",
           "APEI",
+          "FLO",
           "EL"
         ],
-        "picks_at": "2026-12-02T00:00:00"
+        "picks_at": "2026-12-03T00:00:00"
       },
       {
         "sector": "fin",
@@ -53337,31 +53337,31 @@
           "SLQT",
           "EHTH"
         ],
-        "picks_at": "2026-12-02T00:00:00"
+        "picks_at": "2026-12-03T00:00:00"
       },
       {
         "sector": "it",
         "score": -0.004230952043673963,
         "today_picks": [
           "VSAT",
+          "COHU",
+          "AAOI",
           "AOSL",
-          "MXL",
-          "CRNC",
-          "AAOI"
+          "MXL"
         ],
-        "picks_at": "2026-12-02T00:00:00"
+        "picks_at": "2026-12-03T00:00:00"
       },
       {
         "sector": "en",
         "score": -0.005309493424141443,
         "today_picks": [
-          "PTEN",
-          "LEU",
+          "LBRT",
+          "GEOS",
           "NBR",
-          "CLB",
+          "PTEN",
           "AESI"
         ],
-        "picks_at": "2026-12-02T00:00:00"
+        "picks_at": "2026-12-03T00:00:00"
       }
     ],
     "conf": [
@@ -53371,11 +53371,11 @@
         "today_picks": [
           "KALU",
           "CENX",
+          "FCX",
           "CNL",
-          "CDE",
-          "HL"
+          "CDE"
         ],
-        "picks_at": "2026-12-02T00:00:00"
+        "picks_at": "2026-12-03T00:00:00"
       },
       {
         "sector": "re",
@@ -53387,7 +53387,7 @@
           "RC",
           "GPMT"
         ],
-        "picks_at": "2026-12-02T00:00:00"
+        "picks_at": "2026-12-03T00:00:00"
       },
       {
         "sector": "hc",
@@ -53395,11 +53395,11 @@
         "today_picks": [
           "CHRS",
           "ORGO",
-          "WW",
+          "POM",
           "QDEL",
-          "POM"
+          "WW"
         ],
-        "picks_at": "2026-12-02T00:00:00"
+        "picks_at": "2026-12-03T00:00:00"
       },
       {
         "sector": "fin",
@@ -53411,21 +53411,21 @@
           "SLQT",
           "EHTH"
         ],
-        "picks_at": "2026-12-02T00:00:00"
+        "picks_at": "2026-12-03T00:00:00"
       },
       {
         "sector": "cs",
         "score": 0.4,
         "today_picks": [
-          "GOOG",
           "GOOGL",
+          "GOOG",
           "ECHO",
-          "SSP",
-          "META"
+          "PINS",
+          "SSP"
         ],
-        "picks_at": "2026-12-02T00:00:00"
+        "picks_at": "2026-12-03T00:00:00"
       }
     ]
   },
-  "updated_at": "2026-12-02T01:30:10.179167+00:00"
+  "updated_at": "2026-12-03T01:30:06.867716+00:00"
 }
