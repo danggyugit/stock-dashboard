@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T17:33:01.690327+00:00",
+  "updated_at": "2026-12-04T17:32:59.207212+00:00",
   "common_config": {
     "cap_tiers": [
       "Large Cap",
@@ -17,7 +17,7 @@
     "use_mom_filter": false,
     "use_turnover_buffer": true,
     "start": "2010-01-01T00:00:00",
-    "end": "2026-12-03T00:00:00",
+    "end": "2026-12-04T00:00:00",
     "min_test": 5
   },
   "sectors": [
@@ -47,7 +47,7 @@
         "Information Technology"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:30:45.591550+00:00"
+      "updated_at": "2026-12-04T17:30:43.633938+00:00"
     },
     "it_momentum": {
       "name": "IT Momentum-Weight (No Cash)",
@@ -56,7 +56,7 @@
         "Information Technology"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:30:46.147843+00:00"
+      "updated_at": "2026-12-04T17:30:44.232801+00:00"
     },
     "it_invvol": {
       "name": "IT Inverse-Vol (No Cash)",
@@ -65,7 +65,7 @@
         "Information Technology"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:30:46.691242+00:00"
+      "updated_at": "2026-12-04T17:30:44.827177+00:00"
     },
     "it_ensemble": {
       "name": "IT Ensemble ML + Inv-Vol",
@@ -74,7 +74,7 @@
         "Information Technology"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:30:47.301462+00:00"
+      "updated_at": "2026-12-04T17:30:45.496146+00:00"
     },
     "it_regime": {
       "name": "IT Inv-Vol + Regime Cash",
@@ -83,7 +83,7 @@
         "Information Technology"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:30:49.182903+00:00"
+      "updated_at": "2026-12-04T17:30:47.516409+00:00"
     },
     "hc_equal": {
       "name": "Health Care Equal Weight (No Cash)",
@@ -92,7 +92,7 @@
         "Health Care"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:30:54.882713+00:00"
+      "updated_at": "2026-12-04T17:30:53.162270+00:00"
     },
     "hc_momentum": {
       "name": "Health Care Momentum-Weight (No Cash)",
@@ -101,7 +101,7 @@
         "Health Care"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:30:55.368153+00:00"
+      "updated_at": "2026-12-04T17:30:53.648799+00:00"
     },
     "hc_invvol": {
       "name": "Health Care Inverse-Vol (No Cash)",
@@ -110,7 +110,7 @@
         "Health Care"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:30:55.903823+00:00"
+      "updated_at": "2026-12-04T17:30:54.132615+00:00"
     },
     "hc_ensemble": {
       "name": "Health Care Ensemble ML + Inv-Vol",
@@ -119,7 +119,7 @@
         "Health Care"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:30:56.686074+00:00"
+      "updated_at": "2026-12-04T17:30:54.892766+00:00"
     },
     "hc_regime": {
       "name": "Health Care Inv-Vol + Regime Cash",
@@ -128,7 +128,7 @@
         "Health Care"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:30:57.957391+00:00"
+      "updated_at": "2026-12-04T17:30:56.244382+00:00"
     },
     "fin_equal": {
       "name": "Financials Equal Weight (No Cash)",
@@ -137,7 +137,7 @@
         "Financials"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:31:06.226786+00:00"
+      "updated_at": "2026-12-04T17:31:04.471648+00:00"
     },
     "fin_momentum": {
       "name": "Financials Momentum-Weight (No Cash)",
@@ -146,7 +146,7 @@
         "Financials"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:31:06.863223+00:00"
+      "updated_at": "2026-12-04T17:31:05.337248+00:00"
     },
     "fin_invvol": {
       "name": "Financials Inverse-Vol (No Cash)",
@@ -155,7 +155,7 @@
         "Financials"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:31:07.773735+00:00"
+      "updated_at": "2026-12-04T17:31:05.962286+00:00"
     },
     "fin_ensemble": {
       "name": "Financials Ensemble ML + Inv-Vol",
@@ -164,7 +164,7 @@
         "Financials"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:31:08.477685+00:00"
+      "updated_at": "2026-12-04T17:31:06.623361+00:00"
     },
     "fin_regime": {
       "name": "Financials Inv-Vol + Regime Cash",
@@ -173,7 +173,7 @@
         "Financials"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:31:09.940385+00:00"
+      "updated_at": "2026-12-04T17:31:08.238330+00:00"
     },
     "cd_equal": {
       "name": "Consumer Disc. Equal Weight (No Cash)",
@@ -182,7 +182,7 @@
         "Consumer Discretionary"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:31:16.993623+00:00"
+      "updated_at": "2026-12-04T17:31:15.348710+00:00"
     },
     "cd_momentum": {
       "name": "Consumer Disc. Momentum-Weight (No Cash)",
@@ -191,7 +191,7 @@
         "Consumer Discretionary"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:31:17.551295+00:00"
+      "updated_at": "2026-12-04T17:31:15.944775+00:00"
     },
     "cd_invvol": {
       "name": "Consumer Disc. Inverse-Vol (No Cash)",
@@ -200,7 +200,7 @@
         "Consumer Discretionary"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:31:18.068930+00:00"
+      "updated_at": "2026-12-04T17:31:16.483306+00:00"
     },
     "cd_ensemble": {
       "name": "Consumer Disc. Ensemble ML + Inv-Vol",
@@ -209,7 +209,7 @@
         "Consumer Discretionary"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:31:18.729470+00:00"
+      "updated_at": "2026-12-04T17:31:17.058099+00:00"
     },
     "cd_regime": {
       "name": "Consumer Disc. Inv-Vol + Regime Cash",
@@ -218,7 +218,7 @@
         "Consumer Discretionary"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:31:20.003437+00:00"
+      "updated_at": "2026-12-04T17:31:18.529914+00:00"
     },
     "cs_equal": {
       "name": "Comm. Services Equal Weight (No Cash)",
@@ -227,7 +227,7 @@
         "Communication Services"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:31:22.232470+00:00"
+      "updated_at": "2026-12-04T17:31:20.686263+00:00"
     },
     "cs_momentum": {
       "name": "Comm. Services Momentum-Weight (No Cash)",
@@ -236,7 +236,7 @@
         "Communication Services"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:31:22.504725+00:00"
+      "updated_at": "2026-12-04T17:31:20.956144+00:00"
     },
     "cs_invvol": {
       "name": "Comm. Services Inverse-Vol (No Cash)",
@@ -245,7 +245,7 @@
         "Communication Services"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:31:22.781240+00:00"
+      "updated_at": "2026-12-04T17:31:21.273142+00:00"
     },
     "cs_ensemble": {
       "name": "Comm. Services Ensemble ML + Inv-Vol",
@@ -254,7 +254,7 @@
         "Communication Services"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:31:23.109706+00:00"
+      "updated_at": "2026-12-04T17:31:21.603090+00:00"
     },
     "cs_regime": {
       "name": "Comm. Services Inv-Vol + Regime Cash",
@@ -263,7 +263,7 @@
         "Communication Services"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:31:24.243252+00:00"
+      "updated_at": "2026-12-04T17:31:22.695693+00:00"
     },
     "ind_equal": {
       "name": "Industrials Equal Weight (No Cash)",
@@ -272,7 +272,7 @@
         "Industrials"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:31:33.093007+00:00"
+      "updated_at": "2026-12-04T17:31:31.297579+00:00"
     },
     "ind_momentum": {
       "name": "Industrials Momentum-Weight (No Cash)",
@@ -281,7 +281,7 @@
         "Industrials"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:31:33.787081+00:00"
+      "updated_at": "2026-12-04T17:31:31.929484+00:00"
     },
     "ind_invvol": {
       "name": "Industrials Inverse-Vol (No Cash)",
@@ -290,7 +290,7 @@
         "Industrials"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:31:34.424500+00:00"
+      "updated_at": "2026-12-04T17:31:32.556810+00:00"
     },
     "ind_ensemble": {
       "name": "Industrials Ensemble ML + Inv-Vol",
@@ -299,7 +299,7 @@
         "Industrials"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:31:35.114687+00:00"
+      "updated_at": "2026-12-04T17:31:33.278282+00:00"
     },
     "ind_regime": {
       "name": "Industrials Inv-Vol + Regime Cash",
@@ -308,7 +308,7 @@
         "Industrials"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:31:36.517359+00:00"
+      "updated_at": "2026-12-04T17:31:35.089271+00:00"
     },
     "staples_equal": {
       "name": "Consumer Stap. Equal Weight (No Cash)",
@@ -317,7 +317,7 @@
         "Consumer Staples"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:31:39.888788+00:00"
+      "updated_at": "2026-12-04T17:31:38.156624+00:00"
     },
     "staples_momentum": {
       "name": "Consumer Stap. Momentum-Weight (No Cash)",
@@ -326,7 +326,7 @@
         "Consumer Staples"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:31:40.263306+00:00"
+      "updated_at": "2026-12-04T17:31:38.499414+00:00"
     },
     "staples_invvol": {
       "name": "Consumer Stap. Inverse-Vol (No Cash)",
@@ -335,7 +335,7 @@
         "Consumer Staples"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:31:40.601024+00:00"
+      "updated_at": "2026-12-04T17:31:38.898920+00:00"
     },
     "staples_ensemble": {
       "name": "Consumer Stap. Ensemble ML + Inv-Vol",
@@ -344,7 +344,7 @@
         "Consumer Staples"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:31:40.932180+00:00"
+      "updated_at": "2026-12-04T17:31:39.418072+00:00"
     },
     "staples_regime": {
       "name": "Consumer Stap. Inv-Vol + Regime Cash",
@@ -353,7 +353,7 @@
         "Consumer Staples"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:31:42.118651+00:00"
+      "updated_at": "2026-12-04T17:31:40.591341+00:00"
     },
     "en_equal": {
       "name": "Energy Equal Weight (No Cash)",
@@ -362,7 +362,7 @@
         "Energy"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:31:44.956948+00:00"
+      "updated_at": "2026-12-04T17:31:43.388794+00:00"
     },
     "en_momentum": {
       "name": "Energy Momentum-Weight (No Cash)",
@@ -371,7 +371,7 @@
         "Energy"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:31:45.264482+00:00"
+      "updated_at": "2026-12-04T17:31:43.696797+00:00"
     },
     "en_invvol": {
       "name": "Energy Inverse-Vol (No Cash)",
@@ -380,7 +380,7 @@
         "Energy"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:31:45.574102+00:00"
+      "updated_at": "2026-12-04T17:31:44.043759+00:00"
     },
     "en_ensemble": {
       "name": "Energy Ensemble ML + Inv-Vol",
@@ -389,7 +389,7 @@
         "Energy"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:31:45.948820+00:00"
+      "updated_at": "2026-12-04T17:31:44.415753+00:00"
     },
     "en_regime": {
       "name": "Energy Inv-Vol + Regime Cash",
@@ -398,7 +398,7 @@
         "Energy"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:31:47.101713+00:00"
+      "updated_at": "2026-12-04T17:31:45.693278+00:00"
     },
     "mat_equal": {
       "name": "Materials Equal Weight (No Cash)",
@@ -407,7 +407,7 @@
         "Materials"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:31:50.300310+00:00"
+      "updated_at": "2026-12-04T17:31:48.858829+00:00"
     },
     "mat_momentum": {
       "name": "Materials Momentum-Weight (No Cash)",
@@ -416,7 +416,7 @@
         "Materials"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:31:50.658915+00:00"
+      "updated_at": "2026-12-04T17:31:49.206341+00:00"
     },
     "mat_invvol": {
       "name": "Materials Inverse-Vol (No Cash)",
@@ -425,7 +425,7 @@
         "Materials"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:31:51.042439+00:00"
+      "updated_at": "2026-12-04T17:31:49.526262+00:00"
     },
     "mat_ensemble": {
       "name": "Materials Ensemble ML + Inv-Vol",
@@ -434,7 +434,7 @@
         "Materials"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:31:51.377565+00:00"
+      "updated_at": "2026-12-04T17:31:49.919868+00:00"
     },
     "mat_regime": {
       "name": "Materials Inv-Vol + Regime Cash",
@@ -443,7 +443,7 @@
         "Materials"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:31:53.052060+00:00"
+      "updated_at": "2026-12-04T17:31:50.999664+00:00"
     },
     "re_equal": {
       "name": "Real Estate Equal Weight (No Cash)",
@@ -452,7 +452,7 @@
         "Real Estate"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:31:57.569254+00:00"
+      "updated_at": "2026-12-04T17:31:55.450580+00:00"
     },
     "re_momentum": {
       "name": "Real Estate Momentum-Weight (No Cash)",
@@ -461,7 +461,7 @@
         "Real Estate"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:31:57.969527+00:00"
+      "updated_at": "2026-12-04T17:31:55.882739+00:00"
     },
     "re_invvol": {
       "name": "Real Estate Inverse-Vol (No Cash)",
@@ -470,7 +470,7 @@
         "Real Estate"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:31:58.470476+00:00"
+      "updated_at": "2026-12-04T17:31:56.261406+00:00"
     },
     "re_ensemble": {
       "name": "Real Estate Ensemble ML + Inv-Vol",
@@ -479,7 +479,7 @@
         "Real Estate"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:31:58.877533+00:00"
+      "updated_at": "2026-12-04T17:31:56.672232+00:00"
     },
     "re_regime": {
       "name": "Real Estate Inv-Vol + Regime Cash",
@@ -488,7 +488,7 @@
         "Real Estate"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:32:00.122586+00:00"
+      "updated_at": "2026-12-04T17:31:57.990615+00:00"
     },
     "all_equal": {
       "name": "Cross-Sector Equal Weight (No Cash)",
@@ -506,7 +506,7 @@
         "Real Estate"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:32:47.282303+00:00"
+      "updated_at": "2026-12-04T17:32:45.487344+00:00"
     },
     "all_momentum": {
       "name": "Cross-Sector Momentum-Weight (No Cash)",
@@ -524,7 +524,7 @@
         "Real Estate"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:32:51.039179+00:00"
+      "updated_at": "2026-12-04T17:32:48.615545+00:00"
     },
     "all_invvol": {
       "name": "Cross-Sector Inverse-Vol (No Cash)",
@@ -542,7 +542,7 @@
         "Real Estate"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:32:54.043458+00:00"
+      "updated_at": "2026-12-04T17:32:51.593235+00:00"
     },
     "all_ensemble": {
       "name": "Cross-Sector Ensemble ML + Inv-Vol",
@@ -560,7 +560,7 @@
         "Real Estate"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:32:57.635988+00:00"
+      "updated_at": "2026-12-04T17:32:55.219943+00:00"
     },
     "all_regime": {
       "name": "Cross-Sector Inv-Vol + Regime Cash",
@@ -578,7 +578,7 @@
         "Real Estate"
       ],
       "success": true,
-      "updated_at": "2026-12-03T17:33:01.579598+00:00"
+      "updated_at": "2026-12-04T17:32:59.101805+00:00"
     }
   },
   "failures": []
