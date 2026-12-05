@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T18:07:27.516176+00:00",
+  "updated_at": "2026-12-05T18:31:10.257740+00:00",
   "common_config": {
     "cap_tiers": [
       "Large Cap",
@@ -137,7 +137,7 @@
         "Financials"
       ],
       "success": true,
-      "updated_at": "2026-12-04T17:31:04.471648+00:00"
+      "updated_at": "2026-12-05T18:26:11.506393+00:00"
     },
     "fin_momentum": {
       "name": "Financials Momentum-Weight (No Cash)",
@@ -146,7 +146,7 @@
         "Financials"
       ],
       "success": true,
-      "updated_at": "2026-12-04T17:31:05.337248+00:00"
+      "updated_at": "2026-12-05T18:26:57.219821+00:00"
     },
     "fin_invvol": {
       "name": "Financials Inverse-Vol (No Cash)",
@@ -155,7 +155,7 @@
         "Financials"
       ],
       "success": true,
-      "updated_at": "2026-12-04T17:31:05.962286+00:00"
+      "updated_at": "2026-12-05T18:27:41.953504+00:00"
     },
     "fin_ensemble": {
       "name": "Financials Ensemble ML + Inv-Vol",
@@ -164,7 +164,7 @@
         "Financials"
       ],
       "success": true,
-      "updated_at": "2026-12-04T17:31:06.623361+00:00"
+      "updated_at": "2026-12-05T18:29:12.387080+00:00"
     },
     "fin_regime": {
       "name": "Financials Inv-Vol + Regime Cash",
@@ -173,7 +173,7 @@
         "Financials"
       ],
       "success": true,
-      "updated_at": "2026-12-04T17:31:08.238330+00:00"
+      "updated_at": "2026-12-05T18:31:10.160136+00:00"
     },
     "cd_equal": {
       "name": "Consumer Disc. Equal Weight (No Cash)",
