@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T18:53:44.162329+00:00",
+  "updated_at": "2026-12-05T19:03:42.087192+00:00",
   "common_config": {
     "cap_tiers": [
       "Large Cap",
@@ -227,7 +227,7 @@
         "Communication Services"
       ],
       "success": true,
-      "updated_at": "2026-12-04T17:31:20.686263+00:00"
+      "updated_at": "2026-12-05T18:59:03.833671+00:00"
     },
     "cs_momentum": {
       "name": "Comm. Services Momentum-Weight (No Cash)",
@@ -236,7 +236,7 @@
         "Communication Services"
       ],
       "success": true,
-      "updated_at": "2026-12-04T17:31:20.956144+00:00"
+      "updated_at": "2026-12-05T18:59:49.040631+00:00"
     },
     "cs_invvol": {
       "name": "Comm. Services Inverse-Vol (No Cash)",
@@ -245,7 +245,7 @@
         "Communication Services"
       ],
       "success": true,
-      "updated_at": "2026-12-04T17:31:21.273142+00:00"
+      "updated_at": "2026-12-05T19:00:28.966857+00:00"
     },
     "cs_ensemble": {
       "name": "Comm. Services Ensemble ML + Inv-Vol",
@@ -254,7 +254,7 @@
         "Communication Services"
       ],
       "success": true,
-      "updated_at": "2026-12-04T17:31:21.603090+00:00"
+      "updated_at": "2026-12-05T19:01:46.137834+00:00"
     },
     "cs_regime": {
       "name": "Comm. Services Inv-Vol + Regime Cash",
@@ -263,7 +263,7 @@
         "Communication Services"
       ],
       "success": true,
-      "updated_at": "2026-12-04T17:31:22.695693+00:00"
+      "updated_at": "2026-12-05T19:03:41.977855+00:00"
     },
     "ind_equal": {
       "name": "Industrials Equal Weight (No Cash)",
