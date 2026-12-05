@@ -1,7 +1,7 @@
 {
- "table_as_of": "2026-12-05",
+ "table_as_of": "2026-12-06",
  "table_source": "live",
- "snapshot_as_of": "2026-12-05",
+ "snapshot_as_of": "2026-12-06",
  "snapshot_members": [
   "AA",
   "AAL",
@@ -404,6 +404,6 @@
   "YETI",
   "ZION"
  ],
- "updated_at": "2026-12-04T17:00:10.839398+00:00",
+ "updated_at": "2026-12-05T17:00:12.224791+00:00",
  "rows": 597
 }
