@@ -1,7 +1,7 @@
 {
- "table_as_of": "2026-12-06",
+ "table_as_of": "2026-12-07",
  "table_source": "live",
- "snapshot_as_of": "2026-12-06",
+ "snapshot_as_of": "2026-12-07",
  "snapshot_members": [
   "AA",
   "AAL",
@@ -275,6 +275,7 @@
   "OZK",
   "PAG",
   "PATH",
+  "PAYC",
   "PB",
   "PBF",
   "PCTY",
@@ -302,6 +303,7 @@
   "RGEN",
   "RGLD",
   "RH",
+  "RIG",
   "RLI",
   "RMBS",
   "RNR",
@@ -331,7 +333,6 @@
   "SLM",
   "SMG",
   "SMTC",
-  "SN",
   "SNX",
   "SOLS",
   "SON",
@@ -346,7 +347,6 @@
   "SUI",
   "SWX",
   "SYNA",
-  "TCBI",
   "TEX",
   "THC",
   "THG",
@@ -361,6 +361,7 @@
   "TTC",
   "TTEK",
   "TTMI",
+  "TXCP",
   "TXNM",
   "TXRH",
   "UBSI",
@@ -371,7 +372,6 @@
   "UNM",
   "USFD",
   "UTHR",
-  "VAL",
   "VC",
   "VFC",
   "VIAV",
@@ -404,6 +404,6 @@
   "YETI",
   "ZION"
  ],
- "updated_at": "2026-12-05T17:00:12.224791+00:00",
- "rows": 597
+ "updated_at": "2026-12-06T17:00:13.852507+00:00",
+ "rows": 599
 }

@@ -3618,5 +3618,13 @@
  "ECHO": {
   "name": "EchoStar Corporation",
   "sector": "Communication Services"
+ },
+ "SN": {
+  "name": "SharkNinja, Inc.",
+  "sector": "Consumer Discretionary"
+ },
+ "VAL": {
+  "name": "Valaris Limited",
+  "sector": "Energy"
  }
 }

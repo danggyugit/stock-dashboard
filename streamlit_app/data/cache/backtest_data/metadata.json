@@ -4265,7 +4265,7 @@
   },
   {
     "ticker": "ASH",
-    "name": "Ashland Global",
+    "name": "Ashland Inc.[2]",
     "sector": "Materials",
     "cap_tier": "Mid Cap",
     "industry": NaN,
@@ -4329,7 +4329,7 @@
   },
   {
     "ticker": "AYI",
-    "name": "Acuity Brands",
+    "name": "Acuity Inc.[3]",
     "sector": "Industrials",
     "cap_tier": "Mid Cap",
     "industry": NaN,
@@ -5825,7 +5825,7 @@
   },
   {
     "ticker": "MKSI",
-    "name": "MKS Instruments",
+    "name": "MKS Inc.[18]",
     "sector": "Information Technology",
     "cap_tier": "Mid Cap",
     "industry": NaN,
@@ -6200,6 +6200,14 @@
     "universe": NaN
   },
   {
+    "ticker": "PAYC",
+    "name": "Paycom Software, Inc.",
+    "sector": "Industrials",
+    "cap_tier": "Mid Cap",
+    "industry": NaN,
+    "universe": NaN
+  },
+  {
     "ticker": "PB",
     "name": "Prosperity Bancshares",
     "sector": "Financials",
@@ -6411,6 +6419,14 @@
     "ticker": "RH",
     "name": "RH",
     "sector": "Consumer Discretionary",
+    "cap_tier": "Mid Cap",
+    "industry": NaN,
+    "universe": NaN
+  },
+  {
+    "ticker": "RIG",
+    "name": "Transocean Ltd.",
+    "sector": "Energy",
     "cap_tier": "Mid Cap",
     "industry": NaN,
     "universe": NaN
@@ -6648,14 +6664,6 @@
     "universe": NaN
   },
   {
-    "ticker": "SN",
-    "name": "SharkNinja",
-    "sector": "Consumer Discretionary",
-    "cap_tier": "Mid Cap",
-    "industry": NaN,
-    "universe": NaN
-  },
-  {
     "ticker": "SNX",
     "name": "TD Synnex",
     "sector": "Information Technology",
@@ -6763,14 +6771,6 @@
     "ticker": "SYNA",
     "name": "Synaptics",
     "sector": "Information Technology",
-    "cap_tier": "Mid Cap",
-    "industry": NaN,
-    "universe": NaN
-  },
-  {
-    "ticker": "TCBI",
-    "name": "Texas Capital Bancshares",
-    "sector": "Financials",
     "cap_tier": "Mid Cap",
     "industry": NaN,
     "universe": NaN
@@ -6888,6 +6888,14 @@
     "universe": NaN
   },
   {
+    "ticker": "TXCP[35]",
+    "name": "Texas Capital Bancshares",
+    "sector": "Financials",
+    "cap_tier": "Mid Cap",
+    "industry": NaN,
+    "universe": NaN
+  },
+  {
     "ticker": "TXNM",
     "name": "TXNM Energy",
     "sector": "Utilities",
@@ -6963,14 +6971,6 @@
     "ticker": "UTHR",
     "name": "United Therapeutics",
     "sector": "Health Care",
-    "cap_tier": "Mid Cap",
-    "industry": NaN,
-    "universe": NaN
-  },
-  {
-    "ticker": "VAL",
-    "name": "Valaris",
-    "sector": "Energy",
     "cap_tier": "Mid Cap",
     "industry": NaN,
     "universe": NaN
@@ -10400,14 +10400,6 @@
     "universe": NaN
   },
   {
-    "ticker": "PAYC",
-    "name": "Paycom",
-    "sector": "Industrials",
-    "cap_tier": "Small Cap",
-    "industry": NaN,
-    "universe": NaN
-  },
-  {
     "ticker": "PAYO",
     "name": "Payoneer Global Inc.",
     "sector": "Financials",
@@ -13400,14 +13392,6 @@
     "universe": "former"
   },
   {
-    "ticker": "RIG",
-    "name": "Transocean Ltd (Switzerland)",
-    "sector": "Energy",
-    "cap_tier": "Large Cap",
-    "industry": "",
-    "universe": "former"
-  },
-  {
     "ticker": "RRD",
     "name": "RRD",
     "sector": "Unknown",
@@ -15688,14 +15672,6 @@
     "universe": "former"
   },
   {
-    "ticker": "RIG",
-    "name": "Transocean Ltd (Switzerland)",
-    "sector": "Energy",
-    "cap_tier": "Mid Cap",
-    "industry": "",
-    "universe": "former"
-  },
-  {
     "ticker": "RLGY",
     "name": "RLGY",
     "sector": "Unknown",
@@ -15883,6 +15859,14 @@
     "ticker": "SLXP",
     "name": "SLXP",
     "sector": "Unknown",
+    "cap_tier": "Mid Cap",
+    "industry": "",
+    "universe": "former"
+  },
+  {
+    "ticker": "SN",
+    "name": "SharkNinja, Inc.",
+    "sector": "Consumer Discretionary",
     "cap_tier": "Mid Cap",
     "industry": "",
     "universe": "former"
@@ -16211,6 +16195,14 @@
     "ticker": "UTIW",
     "name": "UTIW",
     "sector": "Unknown",
+    "cap_tier": "Mid Cap",
+    "industry": "",
+    "universe": "former"
+  },
+  {
+    "ticker": "VAL",
+    "name": "Valaris Limited",
+    "sector": "Energy",
     "cap_tier": "Mid Cap",
     "industry": "",
     "universe": "former"
@@ -19419,6 +19411,14 @@
     "ticker": "UVE",
     "name": "UNIVERSAL INSURANCE HOLDINGS IN",
     "sector": "Financials",
+    "cap_tier": "Small Cap",
+    "industry": "",
+    "universe": "former"
+  },
+  {
+    "ticker": "VAL",
+    "name": "Valaris Limited",
+    "sector": "Energy",
     "cap_tier": "Small Cap",
     "industry": "",
     "universe": "former"
