@@ -3626,5 +3626,13 @@
  "VAL": {
   "name": "Valaris Limited",
   "sector": "Energy"
+ },
+ "AES": {
+  "name": "The AES Corporation",
+  "sector": "Utilities"
+ },
+ "LEG": {
+  "name": "Leggett & Platt, Incorporated",
+  "sector": "Consumer Discretionary"
  }
 }

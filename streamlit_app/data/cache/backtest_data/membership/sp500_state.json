@@ -1,7 +1,7 @@
 {
  "table_as_of": "2026-07-19",
  "table_source": "revision",
- "snapshot_as_of": "2026-12-07",
+ "snapshot_as_of": "2026-12-08",
  "snapshot_members": [
   "A",
   "AAPL",
@@ -17,7 +17,6 @@
   "ADSK",
   "AEE",
   "AEP",
-  "AES",
   "AFL",
   "AIG",
   "AIZ",
@@ -393,6 +392,7 @@
   "REGN",
   "RF",
   "RJF",
+  "RKT",
   "RL",
   "RMD",
   "ROK",
@@ -410,6 +410,7 @@
   "SKYD",
   "SLB",
   "SMCI",
+  "SN",
   "SNA",
   "SNDK",
   "SNPS",
@@ -432,7 +433,6 @@
   "T",
   "TDG",
   "TDY",
-  "TECH",
   "TEL",
   "TER",
   "TFC",
@@ -507,6 +507,6 @@
   "ZBRA",
   "ZTS"
  ],
- "updated_at": "2026-12-06T17:00:11.361852+00:00",
- "rows": 426
+ "updated_at": "2026-12-07T17:00:11.614156+00:00",
+ "rows": 430
 }

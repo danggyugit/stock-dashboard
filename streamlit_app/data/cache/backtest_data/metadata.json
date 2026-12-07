@@ -56,14 +56,6 @@
     "universe": NaN
   },
   {
-    "ticker": "AES",
-    "name": "AES Corporation",
-    "sector": "Utilities",
-    "cap_tier": "Large Cap",
-    "industry": NaN,
-    "universe": NaN
-  },
-  {
     "ticker": "AFL",
     "name": "Aflac",
     "sector": "Financials",
@@ -491,14 +483,6 @@
     "ticker": "BBY",
     "name": "Best Buy",
     "sector": "Consumer Discretionary",
-    "cap_tier": "Large Cap",
-    "industry": NaN,
-    "universe": NaN
-  },
-  {
-    "ticker": "TECH",
-    "name": "Bio-Techne",
-    "sector": "Health Care",
     "cap_tier": "Large Cap",
     "industry": NaN,
     "universe": NaN
@@ -3152,6 +3136,14 @@
     "universe": NaN
   },
   {
+    "ticker": "RKT",
+    "name": "Rocket Companies",
+    "sector": "Financials",
+    "cap_tier": "Large Cap",
+    "industry": NaN,
+    "universe": NaN
+  },
+  {
     "ticker": "ROK",
     "name": "Rockwell Automation",
     "sector": "Industrials",
@@ -3259,6 +3251,14 @@
     "ticker": "NOW",
     "name": "ServiceNow",
     "sector": "Information Technology",
+    "cap_tier": "Large Cap",
+    "industry": NaN,
+    "universe": NaN
+  },
+  {
+    "ticker": "SN",
+    "name": "SharkNinja",
+    "sector": "Consumer Discretionary",
     "cap_tier": "Large Cap",
     "industry": NaN,
     "universe": NaN
@@ -9616,14 +9616,6 @@
     "universe": NaN
   },
   {
-    "ticker": "LEG",
-    "name": "Leggett & Platt",
-    "sector": "Consumer Discretionary",
-    "cap_tier": "Small Cap",
-    "industry": NaN,
-    "universe": NaN
-  },
-  {
     "ticker": "LEU",
     "name": "Centrus Energy Corp.",
     "sector": "Energy",
@@ -11344,6 +11336,14 @@
     "universe": NaN
   },
   {
+    "ticker": "TENB",
+    "name": "Tenable, Inc.",
+    "sector": "Information Technology",
+    "cap_tier": "Small Cap",
+    "industry": NaN,
+    "universe": NaN
+  },
+  {
     "ticker": "TFIN",
     "name": "Triumph Bancorp, Inc.",
     "sector": "Financials",
@@ -12035,6 +12035,14 @@
     "ticker": "ADS",
     "name": "ADS",
     "sector": "Unknown",
+    "cap_tier": "Large Cap",
+    "industry": "",
+    "universe": "former"
+  },
+  {
+    "ticker": "AES",
+    "name": "The AES Corporation",
+    "sector": "Utilities",
     "cap_tier": "Large Cap",
     "industry": "",
     "universe": "former"
@@ -13000,6 +13008,14 @@
     "universe": "former"
   },
   {
+    "ticker": "LEG",
+    "name": "Leggett & Platt, Incorporated",
+    "sector": "Consumer Discretionary",
+    "cap_tier": "Large Cap",
+    "industry": "",
+    "universe": "former"
+  },
+  {
     "ticker": "LIFE",
     "name": "Ethos Technologies Inc.",
     "sector": "Financials",
@@ -13611,6 +13627,14 @@
     "ticker": "TE",
     "name": "T1 Energy Inc.",
     "sector": "Industrials",
+    "cap_tier": "Large Cap",
+    "industry": "",
+    "universe": "former"
+  },
+  {
+    "ticker": "TECH",
+    "name": "Bio-Techne Corp",
+    "sector": "Health Care",
     "cap_tier": "Large Cap",
     "industry": "",
     "universe": "former"
@@ -15120,6 +15144,14 @@
     "universe": "former"
   },
   {
+    "ticker": "LEG",
+    "name": "Leggett & Platt, Incorporated",
+    "sector": "Consumer Discretionary",
+    "cap_tier": "Mid Cap",
+    "industry": "",
+    "universe": "former"
+  },
+  {
     "ticker": "LHCG",
     "name": "LHCG",
     "sector": "Unknown",
@@ -15864,14 +15896,6 @@
     "universe": "former"
   },
   {
-    "ticker": "SN",
-    "name": "SharkNinja, Inc.",
-    "sector": "Consumer Discretionary",
-    "cap_tier": "Mid Cap",
-    "industry": "",
-    "universe": "former"
-  },
-  {
     "ticker": "SNV",
     "name": "SNV",
     "sector": "Unknown",
@@ -16019,6 +16043,14 @@
     "ticker": "TECD",
     "name": "TECD",
     "sector": "Unknown",
+    "cap_tier": "Mid Cap",
+    "industry": "",
+    "universe": "former"
+  },
+  {
+    "ticker": "TECH",
+    "name": "Bio-Techne Corp",
+    "sector": "Health Care",
     "cap_tier": "Mid Cap",
     "industry": "",
     "universe": "former"
@@ -18099,6 +18131,14 @@
     "ticker": "LDL",
     "name": "LDL",
     "sector": "Unknown",
+    "cap_tier": "Small Cap",
+    "industry": "",
+    "universe": "former"
+  },
+  {
+    "ticker": "LEG",
+    "name": "Leggett & Platt, Incorporated",
+    "sector": "Consumer Discretionary",
     "cap_tier": "Small Cap",
     "industry": "",
     "universe": "former"

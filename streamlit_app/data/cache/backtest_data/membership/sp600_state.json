@@ -1,7 +1,7 @@
 {
- "table_as_of": "2026-12-07",
+ "table_as_of": "2026-12-08",
  "table_source": "live",
- "snapshot_as_of": "2026-12-07",
+ "snapshot_as_of": "2026-12-08",
  "snapshot_members": [
   "AAMI",
   "AAP",
@@ -306,7 +306,6 @@
   "LAZ",
   "LBRT",
   "LCII",
-  "LEG",
   "LEU",
   "LFST",
   "LGIH",
@@ -523,6 +522,7 @@
   "TDC",
   "TDS",
   "TDW",
+  "TENB",
   "TFIN",
   "TFX",
   "TGTX",
@@ -607,6 +607,6 @@
   "ZD",
   "ZWS"
  ],
- "updated_at": "2026-12-06T17:00:14.766600+00:00",
- "rows": 491
+ "updated_at": "2026-12-07T17:00:19.790378+00:00",
+ "rows": 492
 }
