@@ -1,5 +1,5 @@
 {
-  "cached_at": "2026-12-07T22:15:06.169670+00:00",
+  "cached_at": "2026-12-08T22:15:03.930501+00:00",
   "start": "2021-01-01",
   "series": {
     "walcl": {
@@ -14,10 +14,10 @@
     "rrp": {
       "series_id": "RRPONTSYD",
       "freq": "D",
-      "points": 1479,
+      "points": 1480,
       "latest": {
-        "date": "2026-12-07",
-        "value": 0.686
+        "date": "2026-12-08",
+        "value": 0.481
       }
     },
     "tga": {
@@ -43,8 +43,8 @@
       "freq": "D",
       "points": 784,
       "latest": {
-        "date": "2026-12-04",
-        "value": 3.55
+        "date": "2026-12-07",
+        "value": 3.63
       }
     },
     "m1": {
@@ -77,45 +77,45 @@
     "dgs3mo": {
       "series_id": "DGS3MO",
       "freq": "D",
-      "points": 1481,
+      "points": 1482,
       "latest": {
-        "date": "2026-12-04",
-        "value": 4.34
+        "date": "2026-12-07",
+        "value": 4.37
       }
     },
     "dgs2": {
       "series_id": "DGS2",
       "freq": "D",
-      "points": 1481,
+      "points": 1482,
       "latest": {
-        "date": "2026-12-04",
+        "date": "2026-12-07",
         "value": 4.79
       }
     },
     "dgs5": {
       "series_id": "DGS5",
       "freq": "D",
-      "points": 1481,
+      "points": 1482,
       "latest": {
-        "date": "2026-12-04",
-        "value": 4.85
+        "date": "2026-12-07",
+        "value": 4.84
       }
     },
     "dgs10": {
       "series_id": "DGS10",
       "freq": "D",
-      "points": 1481,
+      "points": 1482,
       "latest": {
-        "date": "2026-12-04",
+        "date": "2026-12-07",
         "value": 5.01
       }
     },
     "dgs30": {
       "series_id": "DGS30",
       "freq": "D",
-      "points": 1481,
+      "points": 1482,
       "latest": {
-        "date": "2026-12-04",
+        "date": "2026-12-07",
         "value": 5.37
       }
     },
