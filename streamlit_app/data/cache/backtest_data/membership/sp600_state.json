@@ -1,7 +1,7 @@
 {
- "table_as_of": "2026-12-09",
+ "table_as_of": "2026-12-10",
  "table_source": "live",
- "snapshot_as_of": "2026-12-09",
+ "snapshot_as_of": "2026-12-10",
  "snapshot_members": [
   "AAMI",
   "AAP",
@@ -147,7 +147,6 @@
   "CVI",
   "CVSA",
   "CWEN",
-  "CWEN-A",
   "CWK",
   "CWST",
   "CWT",
@@ -472,6 +471,7 @@
   "RSI",
   "RUN",
   "RUSHA",
+  "RUSHB",
   "RXO",
   "SABR",
   "SAFE",
@@ -607,6 +607,6 @@
   "ZD",
   "ZWS"
  ],
- "updated_at": "2026-12-08T17:00:13.390965+00:00",
+ "updated_at": "2026-12-09T17:00:16.090775+00:00",
  "rows": 492
 }

@@ -8361,15 +8361,7 @@
   },
   {
     "ticker": "CWEN",
-    "name": "Clearway Energy, Inc. (Class C)",
-    "sector": "Utilities",
-    "cap_tier": "Small Cap",
-    "industry": NaN,
-    "universe": NaN
-  },
-  {
-    "ticker": "CWEN-A",
-    "name": "Clearway Energy, Inc. (Class A)",
+    "name": "Clearway Energy, Inc.",
     "sector": "Utilities",
     "cap_tier": "Small Cap",
     "industry": NaN,
@@ -10929,7 +10921,15 @@
   },
   {
     "ticker": "RUSHA",
-    "name": "Rush Enterprises",
+    "name": "Rush Enterprises (Class A)",
+    "sector": "Industrials",
+    "cap_tier": "Small Cap",
+    "industry": NaN,
+    "universe": NaN
+  },
+  {
+    "ticker": "RUSHB",
+    "name": "Rush Enterprises (Class B)",
     "sector": "Industrials",
     "cap_tier": "Small Cap",
     "industry": NaN,
