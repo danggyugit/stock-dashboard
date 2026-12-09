@@ -1,5 +1,5 @@
 {
-  "cached_at": "2026-12-08T22:15:03.930501+00:00",
+  "cached_at": "2026-12-09T22:15:05.836322+00:00",
   "start": "2021-01-01",
   "series": {
     "walcl": {
@@ -14,10 +14,10 @@
     "rrp": {
       "series_id": "RRPONTSYD",
       "freq": "D",
-      "points": 1480,
+      "points": 1481,
       "latest": {
-        "date": "2026-12-08",
-        "value": 0.481
+        "date": "2026-12-09",
+        "value": 0.281
       }
     },
     "tga": {
@@ -41,10 +41,10 @@
     "hy_oas": {
       "series_id": "BAMLH0A0HYM2",
       "freq": "D",
-      "points": 784,
+      "points": 785,
       "latest": {
-        "date": "2026-12-07",
-        "value": 3.63
+        "date": "2026-12-08",
+        "value": 3.6
       }
     },
     "m1": {
@@ -77,46 +77,46 @@
     "dgs3mo": {
       "series_id": "DGS3MO",
       "freq": "D",
-      "points": 1482,
+      "points": 1483,
       "latest": {
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "value": 4.37
       }
     },
     "dgs2": {
       "series_id": "DGS2",
       "freq": "D",
-      "points": 1482,
+      "points": 1483,
       "latest": {
-        "date": "2026-12-07",
-        "value": 4.79
+        "date": "2026-12-08",
+        "value": 4.83
       }
     },
     "dgs5": {
       "series_id": "DGS5",
       "freq": "D",
-      "points": 1482,
+      "points": 1483,
       "latest": {
-        "date": "2026-12-07",
-        "value": 4.84
+        "date": "2026-12-08",
+        "value": 4.85
       }
     },
     "dgs10": {
       "series_id": "DGS10",
       "freq": "D",
-      "points": 1482,
+      "points": 1483,
       "latest": {
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "value": 5.01
       }
     },
     "dgs30": {
       "series_id": "DGS30",
       "freq": "D",
-      "points": 1482,
+      "points": 1483,
       "latest": {
-        "date": "2026-12-07",
-        "value": 5.37
+        "date": "2026-12-08",
+        "value": 5.38
       }
     },
     "cpi": {
@@ -153,10 +153,10 @@
     "wti": {
       "series_id": "DCOILWTICO",
       "freq": "D",
-      "points": 1478,
+      "points": 1483,
       "latest": {
-        "date": "2026-12-01",
-        "value": 86.72
+        "date": "2026-12-08",
+        "value": 84.21
       }
     },
     "copper": {
@@ -171,10 +171,10 @@
     "natgas": {
       "series_id": "DHHNGSP",
       "freq": "D",
-      "points": 1478,
+      "points": 1483,
       "latest": {
-        "date": "2026-12-01",
-        "value": 3.14
+        "date": "2026-12-08",
+        "value": 3.09
       }
     }
   }
