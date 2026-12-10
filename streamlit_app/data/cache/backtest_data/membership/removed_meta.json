@@ -3634,5 +3634,9 @@
  "LEG": {
   "name": "Leggett & Platt, Incorporated",
   "sector": "Consumer Discretionary"
+ },
+ "BLFS": {
+  "name": "BioLife Solutions, Inc.",
+  "sector": "Health Care"
  }
 }

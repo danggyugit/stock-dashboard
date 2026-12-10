@@ -7864,14 +7864,6 @@
     "universe": NaN
   },
   {
-    "ticker": "BLFS",
-    "name": "BioLife Solutions, Inc.",
-    "sector": "Health Care",
-    "cap_tier": "Small Cap",
-    "industry": NaN,
-    "universe": NaN
-  },
-  {
     "ticker": "BLKB",
     "name": "Blackbaud",
     "sector": "Information Technology",
@@ -8883,6 +8875,14 @@
     "ticker": "FOXF",
     "name": "Fox Factory",
     "sector": "Consumer Discretionary",
+    "cap_tier": "Small Cap",
+    "industry": NaN,
+    "universe": NaN
+  },
+  {
+    "ticker": "FRSH",
+    "name": "Freshworks",
+    "sector": "Information Technology",
     "cap_tier": "Small Cap",
     "industry": NaN,
     "universe": NaN
@@ -16787,6 +16787,14 @@
     "ticker": "BLD",
     "name": "BLD",
     "sector": "Unknown",
+    "cap_tier": "Small Cap",
+    "industry": "",
+    "universe": "former"
+  },
+  {
+    "ticker": "BLFS",
+    "name": "BioLife Solutions, Inc.",
+    "sector": "Health Care",
     "cap_tier": "Small Cap",
     "industry": "",
     "universe": "former"
