@@ -1,50 +1,50 @@
 {
-  "cached_at": "2026-12-09T22:15:05.836322+00:00",
+  "cached_at": "2026-12-10T22:15:04.730146+00:00",
   "start": "2021-01-01",
   "series": {
     "walcl": {
       "series_id": "WALCL",
       "freq": "W",
-      "points": 309,
+      "points": 310,
       "latest": {
-        "date": "2026-12-02",
-        "value": 6737773.0
+        "date": "2026-12-09",
+        "value": 6743107.0
       }
     },
     "rrp": {
       "series_id": "RRPONTSYD",
       "freq": "D",
-      "points": 1481,
+      "points": 1482,
       "latest": {
-        "date": "2026-12-09",
-        "value": 0.281
+        "date": "2026-12-10",
+        "value": 2.645
       }
     },
     "tga": {
       "series_id": "WTREGEN",
       "freq": "W",
-      "points": 309,
+      "points": 310,
       "latest": {
-        "date": "2026-12-02",
-        "value": 962700.0
+        "date": "2026-12-09",
+        "value": 867519.0
       }
     },
     "reserves": {
       "series_id": "WRESBAL",
       "freq": "W",
-      "points": 309,
+      "points": 310,
       "latest": {
-        "date": "2026-12-02",
-        "value": 2905422.0
+        "date": "2026-12-09",
+        "value": 2992295.0
       }
     },
     "hy_oas": {
       "series_id": "BAMLH0A0HYM2",
       "freq": "D",
-      "points": 785,
+      "points": 786,
       "latest": {
-        "date": "2026-12-08",
-        "value": 3.6
+        "date": "2026-12-09",
+        "value": 3.65
       }
     },
     "m1": {
@@ -77,55 +77,55 @@
     "dgs3mo": {
       "series_id": "DGS3MO",
       "freq": "D",
-      "points": 1483,
+      "points": 1484,
       "latest": {
-        "date": "2026-12-08",
-        "value": 4.37
+        "date": "2026-12-09",
+        "value": 4.38
       }
     },
     "dgs2": {
       "series_id": "DGS2",
       "freq": "D",
-      "points": 1483,
+      "points": 1484,
       "latest": {
-        "date": "2026-12-08",
-        "value": 4.83
+        "date": "2026-12-09",
+        "value": 4.78
       }
     },
     "dgs5": {
       "series_id": "DGS5",
       "freq": "D",
-      "points": 1483,
+      "points": 1484,
       "latest": {
-        "date": "2026-12-08",
-        "value": 4.85
+        "date": "2026-12-09",
+        "value": 4.78
       }
     },
     "dgs10": {
       "series_id": "DGS10",
       "freq": "D",
-      "points": 1483,
+      "points": 1484,
       "latest": {
-        "date": "2026-12-08",
-        "value": 5.01
+        "date": "2026-12-09",
+        "value": 4.92
       }
     },
     "dgs30": {
       "series_id": "DGS30",
       "freq": "D",
-      "points": 1483,
+      "points": 1484,
       "latest": {
-        "date": "2026-12-08",
-        "value": 5.38
+        "date": "2026-12-09",
+        "value": 5.31
       }
     },
     "cpi": {
       "series_id": "CPIAUCSL",
       "freq": "M",
-      "points": 69,
+      "points": 70,
       "latest": {
-        "date": "2026-10-01",
-        "value": 337.476
+        "date": "2026-11-01",
+        "value": 337.196
       }
     },
     "core_pce": {
