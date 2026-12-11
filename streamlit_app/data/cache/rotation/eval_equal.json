@@ -53521,61 +53521,61 @@
         "sector": "staples",
         "score": 0.16439815983479078,
         "today_picks": [
-          "FLO",
           "CENT",
-          "ANDE",
+          "FLO",
           "CENTA",
+          "FRPT",
           "ADM"
         ],
-        "picks_at": "2026-12-10T00:00:00"
+        "picks_at": "2026-12-11T00:00:00"
       },
       {
         "sector": "cd",
         "score": 0.10383287545706099,
         "today_picks": [
           "RGS",
-          "UTI",
           "MI",
-          "RH",
-          "RRGB"
+          "UTI",
+          "CAL",
+          "BROS"
         ],
-        "picks_at": "2026-12-10T00:00:00"
+        "picks_at": "2026-12-11T00:00:00"
       },
       {
         "sector": "hc",
         "score": 0.07356586880095684,
         "today_picks": [
+          "EGRX",
           "ORGO",
-          "WW",
           "POM",
-          "CHRS",
-          "EGRX"
+          "WW",
+          "CHRS"
         ],
-        "picks_at": "2026-12-10T00:00:00"
+        "picks_at": "2026-12-11T00:00:00"
       },
       {
         "sector": "it",
         "score": 0.04681859587391646,
         "today_picks": [
-          "MSTR",
-          "SPWR",
-          "ADTN",
           "PI",
-          "AAOI"
+          "MSTR",
+          "VSAT",
+          "ADTN",
+          "MARA"
         ],
-        "picks_at": "2026-12-10T00:00:00"
+        "picks_at": "2026-12-11T00:00:00"
       },
       {
         "sector": "re",
         "score": 0.043425809423936146,
         "today_picks": [
+          "ADAM",
           "MPT",
-          "RC",
           "GPMT",
           "HPP",
-          "AGNT"
+          "RC"
         ],
-        "picks_at": "2026-12-10T00:00:00"
+        "picks_at": "2026-12-11T00:00:00"
       }
     ],
     "mom_3m": [
@@ -53583,61 +53583,61 @@
         "sector": "hc",
         "score": 0.07896981941974968,
         "today_picks": [
+          "EGRX",
           "ORGO",
-          "WW",
           "POM",
-          "CHRS",
-          "EGRX"
+          "WW",
+          "CHRS"
         ],
-        "picks_at": "2026-12-10T00:00:00"
+        "picks_at": "2026-12-11T00:00:00"
       },
       {
         "sector": "en",
         "score": 0.0777749325463426,
         "today_picks": [
-          "TRGP",
           "TALO",
           "REI",
-          "HP",
-          "CRC"
+          "VTOL",
+          "PTEN",
+          "GEOS"
         ],
-        "picks_at": "2026-12-10T00:00:00"
+        "picks_at": "2026-12-11T00:00:00"
       },
       {
         "sector": "it",
         "score": 0.06112610722084977,
         "today_picks": [
-          "MSTR",
-          "SPWR",
-          "ADTN",
           "PI",
-          "AAOI"
+          "MSTR",
+          "VSAT",
+          "ADTN",
+          "MARA"
         ],
-        "picks_at": "2026-12-10T00:00:00"
+        "picks_at": "2026-12-11T00:00:00"
       },
       {
         "sector": "staples",
         "score": 0.057622553237542506,
         "today_picks": [
-          "FLO",
           "CENT",
-          "ANDE",
+          "FLO",
           "CENTA",
+          "FRPT",
           "ADM"
         ],
-        "picks_at": "2026-12-10T00:00:00"
+        "picks_at": "2026-12-11T00:00:00"
       },
       {
         "sector": "re",
         "score": -0.026552208844404124,
         "today_picks": [
+          "ADAM",
           "MPT",
-          "RC",
           "GPMT",
           "HPP",
-          "AGNT"
+          "RC"
         ],
-        "picks_at": "2026-12-10T00:00:00"
+        "picks_at": "2026-12-11T00:00:00"
       }
     ],
     "conf": [
@@ -53645,63 +53645,63 @@
         "sector": "staples",
         "score": 0.8,
         "today_picks": [
-          "FLO",
           "CENT",
-          "ANDE",
+          "FLO",
           "CENTA",
+          "FRPT",
           "ADM"
         ],
-        "picks_at": "2026-12-10T00:00:00"
+        "picks_at": "2026-12-11T00:00:00"
       },
       {
         "sector": "it",
         "score": 0.6,
         "today_picks": [
-          "MSTR",
-          "SPWR",
-          "ADTN",
           "PI",
-          "AAOI"
+          "MSTR",
+          "VSAT",
+          "ADTN",
+          "MARA"
         ],
-        "picks_at": "2026-12-10T00:00:00"
+        "picks_at": "2026-12-11T00:00:00"
       },
       {
         "sector": "cs",
         "score": 0.6,
         "today_picks": [
           "ATNI",
+          "AMCX",
           "NWS",
-          "NWSA",
           "CHTR",
           "YELP"
         ],
-        "picks_at": "2026-12-10T00:00:00"
+        "picks_at": "2026-12-11T00:00:00"
       },
       {
         "sector": "hc",
         "score": 0.4,
         "today_picks": [
+          "EGRX",
           "ORGO",
-          "WW",
           "POM",
-          "CHRS",
-          "EGRX"
+          "WW",
+          "CHRS"
         ],
-        "picks_at": "2026-12-10T00:00:00"
+        "picks_at": "2026-12-11T00:00:00"
       },
       {
         "sector": "cd",
         "score": 0.4,
         "today_picks": [
           "RGS",
-          "UTI",
           "MI",
-          "RH",
-          "RRGB"
+          "UTI",
+          "CAL",
+          "BROS"
         ],
-        "picks_at": "2026-12-10T00:00:00"
+        "picks_at": "2026-12-11T00:00:00"
       }
     ]
   },
-  "updated_at": "2026-12-10T01:30:07.519706+00:00"
+  "updated_at": "2026-12-11T01:30:05.490910+00:00"
 }
