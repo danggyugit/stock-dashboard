@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T18:30:18.218353+00:00",
+  "updated_at": "2026-12-12T18:51:55.761413+00:00",
   "common_config": {
     "cap_tiers": [
       "Large Cap",
@@ -182,7 +182,7 @@
         "Consumer Discretionary"
       ],
       "success": true,
-      "updated_at": "2026-12-11T17:31:16.178144+00:00"
+      "updated_at": "2026-12-12T18:47:02.474584+00:00"
     },
     "cd_momentum": {
       "name": "Consumer Disc. Momentum-Weight (No Cash)",
@@ -191,7 +191,7 @@
         "Consumer Discretionary"
       ],
       "success": true,
-      "updated_at": "2026-12-11T17:31:17.016177+00:00"
+      "updated_at": "2026-12-12T18:47:49.484800+00:00"
     },
     "cd_invvol": {
       "name": "Consumer Disc. Inverse-Vol (No Cash)",
@@ -200,7 +200,7 @@
         "Consumer Discretionary"
       ],
       "success": true,
-      "updated_at": "2026-12-11T17:31:17.565188+00:00"
+      "updated_at": "2026-12-12T18:48:34.410205+00:00"
     },
     "cd_ensemble": {
       "name": "Consumer Disc. Ensemble ML + Inv-Vol",
@@ -209,7 +209,7 @@
         "Consumer Discretionary"
       ],
       "success": true,
-      "updated_at": "2026-12-11T17:31:18.134497+00:00"
+      "updated_at": "2026-12-12T18:50:02.295581+00:00"
     },
     "cd_regime": {
       "name": "Consumer Disc. Inv-Vol + Regime Cash",
@@ -218,7 +218,7 @@
         "Consumer Discretionary"
       ],
       "success": true,
-      "updated_at": "2026-12-11T17:31:19.497602+00:00"
+      "updated_at": "2026-12-12T18:51:55.675442+00:00"
     },
     "cs_equal": {
       "name": "Comm. Services Equal Weight (No Cash)",
