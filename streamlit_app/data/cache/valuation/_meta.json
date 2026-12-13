@@ -1,7 +1,7 @@
 {
-  "universe": "sp500",
-  "saved": 503,
-  "failed": 0,
-  "total": 503,
-  "updated_at": "2026-12-13T16:53:57.092762+00:00"
+  "universe": "sp1500",
+  "saved": 1134,
+  "failed": 367,
+  "total": 1501,
+  "updated_at": "2026-12-13T19:23:16.546343+00:00"
 }
