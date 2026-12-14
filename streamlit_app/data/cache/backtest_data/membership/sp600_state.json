@@ -1,7 +1,7 @@
 {
- "table_as_of": "2026-12-14",
+ "table_as_of": "2026-12-15",
  "table_source": "live",
- "snapshot_as_of": "2026-12-14",
+ "snapshot_as_of": "2026-12-15",
  "snapshot_members": [
   "AAMI",
   "AAP",
@@ -211,7 +211,6 @@
   "FIZZ",
   "FLO",
   "FMC",
-  "FORM",
   "FOXF",
   "FRPT",
   "FRSH",
@@ -394,6 +393,7 @@
   "OGN",
   "OI",
   "OII",
+  "OLN",
   "OMCL",
   "OPLN",
   "OSIS",
@@ -447,7 +447,6 @@
   "PZZA",
   "QDEL",
   "QNST",
-  "QRVO",
   "QTWO",
   "RAL",
   "RAMP",
@@ -587,6 +586,7 @@
   "WGO",
   "WHD",
   "WINA",
+  "WK",
   "WKC",
   "WLY",
   "WOR",
@@ -607,6 +607,6 @@
   "ZD",
   "ZWS"
  ],
- "updated_at": "2026-12-13T17:00:18.020301+00:00",
- "rows": 493
+ "updated_at": "2026-12-14T17:00:14.502249+00:00",
+ "rows": 495
 }

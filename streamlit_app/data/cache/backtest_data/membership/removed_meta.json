@@ -3638,5 +3638,9 @@
  "BLFS": {
   "name": "BioLife Solutions, Inc.",
   "sector": "Health Care"
+ },
+ "QRVO": {
+  "name": "Qorvo, Inc.",
+  "sector": "Information Technology"
  }
 }

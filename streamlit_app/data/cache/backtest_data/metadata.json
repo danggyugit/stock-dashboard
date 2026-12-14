@@ -10320,6 +10320,14 @@
     "universe": NaN
   },
   {
+    "ticker": "OLN",
+    "name": "Olin Corporation",
+    "sector": "Materials",
+    "cap_tier": "Small Cap",
+    "industry": NaN,
+    "universe": NaN
+  },
+  {
     "ticker": "OMCL",
     "name": "Omnicell",
     "sector": "Health Care",
@@ -10731,14 +10739,6 @@
     "ticker": "QNST",
     "name": "QuinStreet, Inc.",
     "sector": "Communication Services",
-    "cap_tier": "Small Cap",
-    "industry": NaN,
-    "universe": NaN
-  },
-  {
-    "ticker": "QRVO",
-    "name": "Qorvo",
-    "sector": "Information Technology",
     "cap_tier": "Small Cap",
     "industry": NaN,
     "universe": NaN
@@ -11851,6 +11851,14 @@
     "ticker": "WINA",
     "name": "Winmark",
     "sector": "Consumer Discretionary",
+    "cap_tier": "Small Cap",
+    "industry": NaN,
+    "universe": NaN
+  },
+  {
+    "ticker": "WK",
+    "name": "Workiva",
+    "sector": "Information Technology",
     "cap_tier": "Small Cap",
     "industry": NaN,
     "universe": NaN
@@ -13371,6 +13379,14 @@
     "ticker": "QEP",
     "name": "QEP",
     "sector": "Unknown",
+    "cap_tier": "Large Cap",
+    "industry": "",
+    "universe": "former"
+  },
+  {
+    "ticker": "QRVO",
+    "name": "Qorvo, Inc.",
+    "sector": "Information Technology",
     "cap_tier": "Large Cap",
     "industry": "",
     "universe": "former"
@@ -15480,14 +15496,6 @@
     "universe": "former"
   },
   {
-    "ticker": "OLN",
-    "name": "Olin Corporation",
-    "sector": "Materials",
-    "cap_tier": "Mid Cap",
-    "industry": "",
-    "universe": "former"
-  },
-  {
     "ticker": "OMI",
     "name": "OMI",
     "sector": "Unknown",
@@ -15651,6 +15659,14 @@
     "ticker": "QLGC",
     "name": "QLGC",
     "sector": "Unknown",
+    "cap_tier": "Mid Cap",
+    "industry": "",
+    "universe": "former"
+  },
+  {
+    "ticker": "QRVO",
+    "name": "Qorvo, Inc.",
+    "sector": "Information Technology",
     "cap_tier": "Mid Cap",
     "industry": "",
     "universe": "former"
@@ -18803,6 +18819,14 @@
     "ticker": "QEP",
     "name": "QEP",
     "sector": "Unknown",
+    "cap_tier": "Small Cap",
+    "industry": "",
+    "universe": "former"
+  },
+  {
+    "ticker": "QRVO",
+    "name": "Qorvo, Inc.",
+    "sector": "Information Technology",
     "cap_tier": "Small Cap",
     "industry": "",
     "universe": "former"
