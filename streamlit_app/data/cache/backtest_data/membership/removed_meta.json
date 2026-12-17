@@ -3642,5 +3642,9 @@
  "QRVO": {
   "name": "Qorvo, Inc.",
   "sector": "Information Technology"
+ },
+ "ACA": {
+  "name": "Arcosa, Inc.",
+  "sector": "Industrials"
  }
 }

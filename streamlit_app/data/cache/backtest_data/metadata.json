@@ -7280,14 +7280,6 @@
     "universe": NaN
   },
   {
-    "ticker": "ACA",
-    "name": "Arcosa, Inc.",
-    "sector": "Industrials",
-    "cap_tier": "Small Cap",
-    "industry": NaN,
-    "universe": NaN
-  },
-  {
     "ticker": "ACAD",
     "name": "Acadia Pharmaceuticals",
     "sector": "Health Care",
@@ -9139,6 +9131,14 @@
     "ticker": "HFWA",
     "name": "Heritage Financial Corporation",
     "sector": "Financials",
+    "cap_tier": "Small Cap",
+    "industry": NaN,
+    "universe": NaN
+  },
+  {
+    "ticker": "HHH",
+    "name": "Howard Hughes Holdings",
+    "sector": "Real Estate",
     "cap_tier": "Small Cap",
     "industry": NaN,
     "universe": NaN
@@ -16491,6 +16491,14 @@
     "ticker": "ABTX",
     "name": "ABTX",
     "sector": "Unknown",
+    "cap_tier": "Small Cap",
+    "industry": "",
+    "universe": "former"
+  },
+  {
+    "ticker": "ACA",
+    "name": "Arcosa, Inc.",
+    "sector": "Industrials",
     "cap_tier": "Small Cap",
     "industry": "",
     "universe": "former"
