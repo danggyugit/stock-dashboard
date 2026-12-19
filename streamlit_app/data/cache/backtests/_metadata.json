@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T19:49:15.880547+00:00",
+  "updated_at": "2026-12-19T20:01:36.833284+00:00",
   "common_config": {
     "cap_tiers": [
       "Large Cap",
@@ -407,7 +407,7 @@
         "Materials"
       ],
       "success": true,
-      "updated_at": "2026-12-18T17:31:48.609540+00:00"
+      "updated_at": "2026-12-19T19:56:11.770611+00:00"
     },
     "mat_momentum": {
       "name": "Materials Momentum-Weight (No Cash)",
@@ -416,7 +416,7 @@
         "Materials"
       ],
       "success": true,
-      "updated_at": "2026-12-18T17:31:48.983066+00:00"
+      "updated_at": "2026-12-19T19:56:56.021558+00:00"
     },
     "mat_invvol": {
       "name": "Materials Inverse-Vol (No Cash)",
@@ -425,7 +425,7 @@
         "Materials"
       ],
       "success": true,
-      "updated_at": "2026-12-18T17:31:49.310329+00:00"
+      "updated_at": "2026-12-19T19:57:39.470494+00:00"
     },
     "mat_ensemble": {
       "name": "Materials Ensemble ML + Inv-Vol",
@@ -434,7 +434,7 @@
         "Materials"
       ],
       "success": true,
-      "updated_at": "2026-12-18T17:31:49.704819+00:00"
+      "updated_at": "2026-12-19T19:58:59.907027+00:00"
     },
     "mat_regime": {
       "name": "Materials Inv-Vol + Regime Cash",
@@ -443,7 +443,7 @@
         "Materials"
       ],
       "success": true,
-      "updated_at": "2026-12-18T17:31:50.872725+00:00"
+      "updated_at": "2026-12-19T20:01:36.732606+00:00"
     },
     "re_equal": {
       "name": "Real Estate Equal Weight (No Cash)",
