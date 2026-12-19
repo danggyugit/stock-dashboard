@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T19:39:12.157835+00:00",
+  "updated_at": "2026-12-19T19:49:15.880547+00:00",
   "common_config": {
     "cap_tiers": [
       "Large Cap",
@@ -362,7 +362,7 @@
         "Energy"
       ],
       "success": true,
-      "updated_at": "2026-12-18T17:31:43.309195+00:00"
+      "updated_at": "2026-12-19T19:44:39.795598+00:00"
     },
     "en_momentum": {
       "name": "Energy Momentum-Weight (No Cash)",
@@ -371,7 +371,7 @@
         "Energy"
       ],
       "success": true,
-      "updated_at": "2026-12-18T17:31:43.660480+00:00"
+      "updated_at": "2026-12-19T19:45:24.044818+00:00"
     },
     "en_invvol": {
       "name": "Energy Inverse-Vol (No Cash)",
@@ -380,7 +380,7 @@
         "Energy"
       ],
       "success": true,
-      "updated_at": "2026-12-18T17:31:44.016085+00:00"
+      "updated_at": "2026-12-19T19:46:07.150601+00:00"
     },
     "en_ensemble": {
       "name": "Energy Ensemble ML + Inv-Vol",
@@ -389,7 +389,7 @@
         "Energy"
       ],
       "success": true,
-      "updated_at": "2026-12-18T17:31:44.349982+00:00"
+      "updated_at": "2026-12-19T19:47:24.414510+00:00"
     },
     "en_regime": {
       "name": "Energy Inv-Vol + Regime Cash",
@@ -398,7 +398,7 @@
         "Energy"
       ],
       "success": true,
-      "updated_at": "2026-12-18T17:31:45.471369+00:00"
+      "updated_at": "2026-12-19T19:49:15.785141+00:00"
     },
     "mat_equal": {
       "name": "Materials Equal Weight (No Cash)",
