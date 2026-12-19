@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T20:17:11.030466+00:00",
+  "updated_at": "2026-12-19T22:39:44.889058+00:00",
   "common_config": {
     "cap_tiers": [
       "Large Cap",
@@ -506,7 +506,7 @@
         "Real Estate"
       ],
       "success": true,
-      "updated_at": "2026-12-18T17:32:43.745208+00:00"
+      "updated_at": "2026-12-19T22:32:05.412439+00:00"
     },
     "all_momentum": {
       "name": "Cross-Sector Momentum-Weight (No Cash)",
@@ -524,7 +524,7 @@
         "Real Estate"
       ],
       "success": true,
-      "updated_at": "2026-12-18T17:32:47.264902+00:00"
+      "updated_at": "2026-12-19T22:33:04.518923+00:00"
     },
     "all_invvol": {
       "name": "Cross-Sector Inverse-Vol (No Cash)",
@@ -542,7 +542,7 @@
         "Real Estate"
       ],
       "success": true,
-      "updated_at": "2026-12-18T17:32:50.142973+00:00"
+      "updated_at": "2026-12-19T22:34:03.485265+00:00"
     },
     "all_ensemble": {
       "name": "Cross-Sector Ensemble ML + Inv-Vol",
@@ -560,7 +560,7 @@
         "Real Estate"
       ],
       "success": true,
-      "updated_at": "2026-12-18T17:32:53.671286+00:00"
+      "updated_at": "2026-12-19T22:36:56.266551+00:00"
     },
     "all_regime": {
       "name": "Cross-Sector Inv-Vol + Regime Cash",
@@ -578,7 +578,7 @@
         "Real Estate"
       ],
       "success": true,
-      "updated_at": "2026-12-18T17:32:57.453219+00:00"
+      "updated_at": "2026-12-19T22:39:44.688181+00:00"
     }
   },
   "failures": []
