@@ -1,86 +1,181 @@
 {
-  "cached_at": "2026-12-20T22:15:05.490719+00:00",
+  "cached_at": "2026-12-21T22:15:05.328532+00:00",
   "start": "2021-01-01",
   "series": {
     "walcl": {
       "series_id": "WALCL",
-      "error": "Length mismatch: Expected axis has 1 elements, new values have 2 elements"
+      "freq": "W",
+      "points": 311,
+      "latest": {
+        "date": "2026-12-16",
+        "value": 6749679.0
+      }
     },
     "rrp": {
       "series_id": "RRPONTSYD",
-      "error": "Length mismatch: Expected axis has 1 elements, new values have 2 elements"
+      "freq": "D",
+      "points": 1489,
+      "latest": {
+        "date": "2026-12-21",
+        "value": 0.296
+      }
     },
     "tga": {
       "series_id": "WTREGEN",
-      "error": "Length mismatch: Expected axis has 1 elements, new values have 2 elements"
+      "freq": "W",
+      "points": 311,
+      "latest": {
+        "date": "2026-12-16",
+        "value": 849676.0
+      }
     },
     "reserves": {
       "series_id": "WRESBAL",
-      "error": "Length mismatch: Expected axis has 1 elements, new values have 2 elements"
+      "freq": "W",
+      "points": 311,
+      "latest": {
+        "date": "2026-12-16",
+        "value": 2995713.0
+      }
     },
     "hy_oas": {
       "series_id": "BAMLH0A0HYM2",
-      "error": "Length mismatch: Expected axis has 1 elements, new values have 2 elements"
+      "freq": "D",
+      "points": 784,
+      "latest": {
+        "date": "2026-12-18",
+        "value": 3.65
+      }
     },
     "m1": {
       "series_id": "M1SL",
-      "error": "Length mismatch: Expected axis has 1 elements, new values have 2 elements"
+      "freq": "M",
+      "points": 70,
+      "latest": {
+        "date": "2026-10-01",
+        "value": 20166.9
+      }
     },
     "m2": {
       "series_id": "M2SL",
-      "error": "Length mismatch: Expected axis has 1 elements, new values have 2 elements"
+      "freq": "M",
+      "points": 70,
+      "latest": {
+        "date": "2026-10-01",
+        "value": 23532.8
+      }
     },
     "fed_funds": {
       "series_id": "FEDFUNDS",
-      "error": "Length mismatch: Expected axis has 1 elements, new values have 2 elements"
+      "freq": "M",
+      "points": 71,
+      "latest": {
+        "date": "2026-11-01",
+        "value": 3.88
+      }
     },
     "dgs3mo": {
       "series_id": "DGS3MO",
-      "error": "Length mismatch: Expected axis has 1 elements, new values have 2 elements"
+      "freq": "D",
+      "points": 1491,
+      "latest": {
+        "date": "2026-12-18",
+        "value": 4.42
+      }
     },
     "dgs2": {
       "series_id": "DGS2",
-      "error": "Length mismatch: Expected axis has 1 elements, new values have 2 elements"
+      "freq": "D",
+      "points": 1491,
+      "latest": {
+        "date": "2026-12-18",
+        "value": 4.81
+      }
     },
     "dgs5": {
       "series_id": "DGS5",
-      "error": "Length mismatch: Expected axis has 1 elements, new values have 2 elements"
+      "freq": "D",
+      "points": 1491,
+      "latest": {
+        "date": "2026-12-18",
+        "value": 4.82
+      }
     },
     "dgs10": {
       "series_id": "DGS10",
-      "error": "Length mismatch: Expected axis has 1 elements, new values have 2 elements"
+      "freq": "D",
+      "points": 1491,
+      "latest": {
+        "date": "2026-12-18",
+        "value": 4.98
+      }
     },
     "dgs30": {
       "series_id": "DGS30",
-      "error": "Length mismatch: Expected axis has 1 elements, new values have 2 elements"
+      "freq": "D",
+      "points": 1491,
+      "latest": {
+        "date": "2026-12-18",
+        "value": 5.37
+      }
     },
     "cpi": {
       "series_id": "CPIAUCSL",
-      "error": "Length mismatch: Expected axis has 1 elements, new values have 2 elements"
+      "freq": "M",
+      "points": 70,
+      "latest": {
+        "date": "2026-11-01",
+        "value": 337.196
+      }
     },
     "core_pce": {
       "series_id": "PCEPILFE",
-      "error": "Length mismatch: Expected axis has 1 elements, new values have 2 elements"
+      "freq": "M",
+      "points": 70,
+      "latest": {
+        "date": "2026-10-01",
+        "value": 131.312
+      }
     },
     "dxy": {
       "series_id": "DTWEXBGS",
-      "error": "Length mismatch: Expected axis has 1 elements, new values have 2 elements"
+      "freq": "D",
+      "points": 1491,
+      "latest": {
+        "date": "2026-12-18",
+        "value": 125.8799
+      }
     },
     "gold": {
       "series_id": "GOLDPMGBD228NLBM",
-      "error": "Length mismatch: Expected axis has 1 elements, new values have 2 elements"
+      "error": "Error tokenizing data. C error: Expected 1 fields in line 6, saw 2\n"
     },
     "wti": {
       "series_id": "DCOILWTICO",
-      "error": "Length mismatch: Expected axis has 1 elements, new values have 2 elements"
+      "freq": "D",
+      "points": 1488,
+      "latest": {
+        "date": "2026-12-15",
+        "value": 77.73
+      }
     },
     "copper": {
       "series_id": "PCOPPUSDM",
-      "error": "Length mismatch: Expected axis has 1 elements, new values have 2 elements"
+      "freq": "M",
+      "points": 71,
+      "latest": {
+        "date": "2026-11-01",
+        "value": 13108.5580952381
+      }
     },
     "natgas": {
       "series_id": "DHHNGSP",
-      "error": "Length mismatch: Expected axis has 1 elements, new values have 2 elements"
+      "freq": "D",
+      "points": 1488,
+      "latest": {
+        "date": "2026-12-15",
+        "value": 3.29
+      }
     }
   }
 }
