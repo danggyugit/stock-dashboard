@@ -3646,5 +3646,17 @@
  "ACA": {
   "name": "Arcosa, Inc.",
   "sector": "Industrials"
+ },
+ "RAMP": {
+  "name": "LiveRamp Holdings, Inc.",
+  "sector": "Information Technology"
+ },
+ "ABR": {
+  "name": "Arbor Realty Trust",
+  "sector": "Real Estate"
+ },
+ "LXP": {
+  "name": "LXP Industrial Trust",
+  "sector": "Real Estate"
  }
 }

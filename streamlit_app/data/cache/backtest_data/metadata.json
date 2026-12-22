@@ -7272,14 +7272,6 @@
     "universe": NaN
   },
   {
-    "ticker": "ABR",
-    "name": "Arbor Realty Trust",
-    "sector": "Financials",
-    "cap_tier": "Small Cap",
-    "industry": NaN,
-    "universe": NaN
-  },
-  {
     "ticker": "ACAD",
     "name": "Acadia Pharmaceuticals",
     "sector": "Health Care",
@@ -7691,6 +7683,14 @@
     "ticker": "AVA",
     "name": "Avista Corporation",
     "sector": "Utilities",
+    "cap_tier": "Small Cap",
+    "industry": NaN,
+    "universe": NaN
+  },
+  {
+    "ticker": "AVPT",
+    "name": "AvePoint",
+    "sector": "Information Technology",
     "cap_tier": "Small Cap",
     "industry": NaN,
     "universe": NaN
@@ -9248,6 +9248,14 @@
     "universe": NaN
   },
   {
+    "ticker": "HURN",
+    "name": "Huron Consulting Group",
+    "sector": "Industrials",
+    "cap_tier": "Small Cap",
+    "industry": NaN,
+    "universe": NaN
+  },
+  {
     "ticker": "HWKN",
     "name": "Hawkins, Inc.",
     "sector": "Materials",
@@ -9307,14 +9315,6 @@
     "ticker": "INDB",
     "name": "Independent Bank Corp.",
     "sector": "Financials",
-    "cap_tier": "Small Cap",
-    "industry": NaN,
-    "universe": NaN
-  },
-  {
-    "ticker": "INDV",
-    "name": "Indivior",
-    "sector": "Health Care",
     "cap_tier": "Small Cap",
     "industry": NaN,
     "universe": NaN
@@ -9688,6 +9688,14 @@
     "universe": NaN
   },
   {
+    "ticker": "LOAR",
+    "name": "Loar Holdings, Inc.",
+    "sector": "Industrials",
+    "cap_tier": "Small Cap",
+    "industry": NaN,
+    "universe": NaN
+  },
+  {
     "ticker": "LPG",
     "name": "Dorian LPG Ltd.",
     "sector": "Energy",
@@ -9747,14 +9755,6 @@
     "ticker": "LW",
     "name": "Lamb Weston",
     "sector": "Consumer Staples",
-    "cap_tier": "Small Cap",
-    "industry": NaN,
-    "universe": NaN
-  },
-  {
-    "ticker": "LXP",
-    "name": "Lexington Realty Trust",
-    "sector": "Real Estate",
     "cap_tier": "Small Cap",
     "industry": NaN,
     "universe": NaN
@@ -9904,6 +9904,14 @@
     "universe": NaN
   },
   {
+    "ticker": "MGRC",
+    "name": "McGrath RentCorp",
+    "sector": "Industrials",
+    "cap_tier": "Small Cap",
+    "industry": NaN,
+    "universe": NaN
+  },
+  {
     "ticker": "MGY",
     "name": "Magnolia Oil & Gas, Corp.",
     "sector": "Energy",
@@ -10010,6 +10018,14 @@
   {
     "ticker": "MSGK",
     "name": "MSG Knickerbockers Corp.",
+    "sector": "Communication Services",
+    "cap_tier": "Small Cap",
+    "industry": NaN,
+    "universe": NaN
+  },
+  {
+    "ticker": "MSGR",
+    "name": "MSG Rangers Corp.",
     "sector": "Communication Services",
     "cap_tier": "Small Cap",
     "industry": NaN,
@@ -10752,14 +10768,6 @@
     "universe": NaN
   },
   {
-    "ticker": "RAMP",
-    "name": "LiveRamp Holdings, Inc.",
-    "sector": "Information Technology",
-    "cap_tier": "Small Cap",
-    "industry": NaN,
-    "universe": NaN
-  },
-  {
     "ticker": "RAL",
     "name": "Ralliant Corp",
     "sector": "Information Technology",
@@ -11273,7 +11281,7 @@
   },
   {
     "ticker": "SUPN",
-    "name": "Supernus, Inc.",
+    "name": "Supernus, Inc",
     "sector": "Health Care",
     "cap_tier": "Small Cap",
     "industry": NaN,
@@ -15680,6 +15688,14 @@
     "universe": "former"
   },
   {
+    "ticker": "RAMP",
+    "name": "LiveRamp Holdings, Inc.",
+    "sector": "Information Technology",
+    "cap_tier": "Mid Cap",
+    "industry": "",
+    "universe": "former"
+  },
+  {
     "ticker": "RAX",
     "name": "RAX",
     "sector": "Unknown",
@@ -16483,6 +16499,14 @@
     "ticker": "AAWW",
     "name": "AAWW",
     "sector": "Unknown",
+    "cap_tier": "Small Cap",
+    "industry": "",
+    "universe": "former"
+  },
+  {
+    "ticker": "ABR",
+    "name": "Arbor Realty Trust",
+    "sector": "Real Estate",
     "cap_tier": "Small Cap",
     "industry": "",
     "universe": "former"
@@ -18232,6 +18256,14 @@
     "universe": "former"
   },
   {
+    "ticker": "LXP",
+    "name": "LXP Industrial Trust",
+    "sector": "Real Estate",
+    "cap_tier": "Small Cap",
+    "industry": "",
+    "universe": "former"
+  },
+  {
     "ticker": "LXU",
     "name": "LSB Industries, Inc.",
     "sector": "Materials",
@@ -18843,6 +18875,14 @@
     "ticker": "QURE",
     "name": "uniQure N.V.",
     "sector": "Health Care",
+    "cap_tier": "Small Cap",
+    "industry": "",
+    "universe": "former"
+  },
+  {
+    "ticker": "RAMP",
+    "name": "LiveRamp Holdings, Inc.",
+    "sector": "Information Technology",
     "cap_tier": "Small Cap",
     "industry": "",
     "universe": "former"
