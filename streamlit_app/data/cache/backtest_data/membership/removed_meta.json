@@ -3658,5 +3658,9 @@
  "LXP": {
   "name": "LXP Industrial Trust",
   "sector": "Real Estate"
+ },
+ "MOS": {
+  "name": "Mosaic Company (The)",
+  "sector": "Materials"
  }
 }

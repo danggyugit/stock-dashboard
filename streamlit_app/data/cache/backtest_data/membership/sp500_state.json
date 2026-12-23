@@ -1,7 +1,7 @@
 {
  "table_as_of": "2026-07-19",
  "table_source": "revision",
- "snapshot_as_of": "2026-12-23",
+ "snapshot_as_of": "2026-12-24",
  "snapshot_members": [
   "A",
   "AAPL",
@@ -43,7 +43,6 @@
   "APO",
   "APP",
   "APTV",
-  "ARE",
   "ARES",
   "ATO",
   "AVGO",
@@ -285,6 +284,7 @@
   "LITE",
   "LLY",
   "LMT",
+  "LNG",
   "LNT",
   "LOW",
   "LRCX",
@@ -311,7 +311,6 @@
   "MMM",
   "MNST",
   "MO",
-  "MOS",
   "MPC",
   "MPWR",
   "MRK",
@@ -395,6 +394,7 @@
   "RKT",
   "RL",
   "RMD",
+  "ROIV",
   "ROK",
   "ROL",
   "ROP",
@@ -507,6 +507,6 @@
   "ZBRA",
   "ZTS"
  ],
- "updated_at": "2026-12-22T17:00:14.766205+00:00",
- "rows": 430
+ "updated_at": "2026-12-23T17:00:12.221261+00:00",
+ "rows": 434
 }

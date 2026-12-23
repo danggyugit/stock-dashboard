@@ -104,14 +104,6 @@
     "universe": NaN
   },
   {
-    "ticker": "ARE",
-    "name": "Alexandria Real Estate Equities",
-    "sector": "Real Estate",
-    "cap_tier": "Large Cap",
-    "industry": NaN,
-    "universe": NaN
-  },
-  {
     "ticker": "ALGN",
     "name": "Align Technology",
     "sector": "Health Care",
@@ -771,6 +763,14 @@
     "ticker": "CHTR",
     "name": "Charter Communications",
     "sector": "Communication Services",
+    "cap_tier": "Large Cap",
+    "industry": NaN,
+    "universe": NaN
+  },
+  {
+    "ticker": "LNG",
+    "name": "Cheniere Energy",
+    "sector": "Energy",
     "cap_tier": "Large Cap",
     "industry": NaN,
     "universe": NaN
@@ -2560,14 +2560,6 @@
     "universe": NaN
   },
   {
-    "ticker": "MOS",
-    "name": "Mosaic Company (The)",
-    "sector": "Materials",
-    "cap_tier": "Large Cap",
-    "industry": NaN,
-    "universe": NaN
-  },
-  {
     "ticker": "MSI",
     "name": "Motorola Solutions",
     "sector": "Information Technology",
@@ -3147,6 +3139,14 @@
     "ticker": "ROK",
     "name": "Rockwell Automation",
     "sector": "Industrials",
+    "cap_tier": "Large Cap",
+    "industry": NaN,
+    "universe": NaN
+  },
+  {
+    "ticker": "ROIV",
+    "name": "Roivant Sciences",
+    "sector": "Health Care",
     "cap_tier": "Large Cap",
     "industry": NaN,
     "universe": NaN
@@ -6451,14 +6451,6 @@
     "ticker": "RNR",
     "name": "RenaissanceRe",
     "sector": "Financials",
-    "cap_tier": "Mid Cap",
-    "industry": NaN,
-    "universe": NaN
-  },
-  {
-    "ticker": "ROIV",
-    "name": "Roivant Sciences",
-    "sector": "Health Care",
     "cap_tier": "Mid Cap",
     "industry": NaN,
     "universe": NaN
@@ -12152,6 +12144,14 @@
     "universe": "former"
   },
   {
+    "ticker": "ARE",
+    "name": "Alexandria Real Estate Equities",
+    "sector": "Real Estate",
+    "cap_tier": "Large Cap",
+    "industry": "",
+    "universe": "former"
+  },
+  {
     "ticker": "ARG",
     "name": "ARG",
     "sector": "Unknown",
@@ -13184,6 +13184,14 @@
     "universe": "former"
   },
   {
+    "ticker": "MOS",
+    "name": "Mosaic Company (The)",
+    "sector": "Materials",
+    "cap_tier": "Large Cap",
+    "industry": "",
+    "universe": "former"
+  },
+  {
     "ticker": "MRO",
     "name": "MRO",
     "sector": "Unknown",
@@ -14051,6 +14059,14 @@
     "ticker": "APPS",
     "name": "Digital Turbine, Inc.",
     "sector": "Information Technology",
+    "cap_tier": "Mid Cap",
+    "industry": "",
+    "universe": "former"
+  },
+  {
+    "ticker": "ARE",
+    "name": "Alexandria Real Estate Equities",
+    "sector": "Real Estate",
     "cap_tier": "Mid Cap",
     "industry": "",
     "universe": "former"
