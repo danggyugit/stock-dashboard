@@ -1,7 +1,7 @@
 {
- "table_as_of": "2026-12-24",
+ "table_as_of": "2026-12-25",
  "table_source": "live",
- "snapshot_as_of": "2026-12-24",
+ "snapshot_as_of": "2026-12-25",
  "snapshot_members": [
   "AAMI",
   "AAP",
@@ -267,6 +267,7 @@
   "ICUI",
   "IIPR",
   "INDB",
+  "INGM",
   "INSP",
   "INSW",
   "INVA",
@@ -408,7 +409,6 @@
   "PAYO",
   "PBH",
   "PBI",
-  "PCRX",
   "PDFS",
   "PEB",
   "PECO",
@@ -607,6 +607,6 @@
   "ZD",
   "ZWS"
  ],
- "updated_at": "2026-12-23T17:00:14.066034+00:00",
- "rows": 501
+ "updated_at": "2026-12-24T17:00:13.306866+00:00",
+ "rows": 502
 }

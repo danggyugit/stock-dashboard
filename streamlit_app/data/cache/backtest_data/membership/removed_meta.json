@@ -3662,5 +3662,9 @@
  "MOS": {
   "name": "Mosaic Company (The)",
   "sector": "Materials"
+ },
+ "PCRX": {
+  "name": "Pacira BioSciences, Inc.",
+  "sector": "Health Care"
  }
 }

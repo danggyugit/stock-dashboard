@@ -9312,6 +9312,14 @@
     "universe": NaN
   },
   {
+    "ticker": "INGM",
+    "name": "Ingram Micro Holding Corp.",
+    "sector": "Information Technology",
+    "cap_tier": "Small Cap",
+    "industry": NaN,
+    "universe": NaN
+  },
+  {
     "ticker": "INSP",
     "name": "Inspire Medical Systems, Inc.",
     "sector": "Health Care",
@@ -10427,14 +10435,6 @@
     "ticker": "PBI",
     "name": "Pitney Bowes, Inc.",
     "sector": "Industrials",
-    "cap_tier": "Small Cap",
-    "industry": NaN,
-    "universe": NaN
-  },
-  {
-    "ticker": "PCRX",
-    "name": "Pacira BioSciences, Inc.",
-    "sector": "Health Care",
     "cap_tier": "Small Cap",
     "industry": NaN,
     "universe": NaN
@@ -18739,6 +18739,14 @@
     "ticker": "PACW",
     "name": "PACW",
     "sector": "Unknown",
+    "cap_tier": "Small Cap",
+    "industry": "",
+    "universe": "former"
+  },
+  {
+    "ticker": "PCRX",
+    "name": "Pacira BioSciences, Inc.",
+    "sector": "Health Care",
     "cap_tier": "Small Cap",
     "industry": "",
     "universe": "former"
