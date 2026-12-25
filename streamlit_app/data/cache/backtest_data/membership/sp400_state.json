@@ -1,7 +1,7 @@
 {
- "table_as_of": "2026-12-25",
+ "table_as_of": "2026-12-26",
  "table_source": "live",
- "snapshot_as_of": "2026-12-25",
+ "snapshot_as_of": "2026-12-26",
  "snapshot_members": [
   "AA",
   "AAL",
@@ -223,6 +223,7 @@
   "LPX",
   "LSCC",
   "LSTR",
+  "LTH",
   "M",
   "MANH",
   "MAT",
@@ -307,7 +308,6 @@
   "RLI",
   "RMBS",
   "RNR",
-  "ROIV",
   "RPM",
   "RRC",
   "RRX",
@@ -348,6 +348,7 @@
   "SWX",
   "SYNA",
   "TEX",
+  "TGTX",
   "THC",
   "THG",
   "THO",
@@ -388,7 +389,6 @@
   "WEX",
   "WFRD",
   "WH",
-  "WHR",
   "WING",
   "WLK",
   "WMG",
@@ -404,6 +404,6 @@
   "YETI",
   "ZION"
  ],
- "updated_at": "2026-12-24T17:00:12.375578+00:00",
- "rows": 599
+ "updated_at": "2026-12-25T17:00:14.417822+00:00",
+ "rows": 601
 }

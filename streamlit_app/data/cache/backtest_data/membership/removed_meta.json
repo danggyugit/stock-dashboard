@@ -3666,5 +3666,9 @@
  "PCRX": {
   "name": "Pacira BioSciences, Inc.",
   "sector": "Health Care"
+ },
+ "WHR": {
+  "name": "Whirlpool Corporation",
+  "sector": "Consumer Discretionary"
  }
 }

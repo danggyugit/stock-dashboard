@@ -5784,6 +5784,14 @@
     "universe": NaN
   },
   {
+    "ticker": "LTH",
+    "name": "Life Time, Inc.",
+    "sector": "Consumer Discretionary",
+    "cap_tier": "Mid Cap",
+    "industry": NaN,
+    "universe": NaN
+  },
+  {
     "ticker": "M",
     "name": "Macy's",
     "sector": "Consumer Discretionary",
@@ -6776,6 +6784,14 @@
     "universe": NaN
   },
   {
+    "ticker": "TGTX",
+    "name": "TG Therapeutics",
+    "sector": "Health Care",
+    "cap_tier": "Mid Cap",
+    "industry": NaN,
+    "universe": NaN
+  },
+  {
     "ticker": "THC",
     "name": "Tenet Health",
     "sector": "Health Care",
@@ -7090,14 +7106,6 @@
   {
     "ticker": "WH",
     "name": "Wyndham Hotels & Resorts",
-    "sector": "Consumer Discretionary",
-    "cap_tier": "Mid Cap",
-    "industry": NaN,
-    "universe": NaN
-  },
-  {
-    "ticker": "WHR",
-    "name": "Whirlpool Corporation",
     "sector": "Consumer Discretionary",
     "cap_tier": "Mid Cap",
     "industry": NaN,
@@ -9736,14 +9744,6 @@
     "universe": NaN
   },
   {
-    "ticker": "LTH",
-    "name": "Life Time Group Holdings, Inc.",
-    "sector": "Consumer Discretionary",
-    "cap_tier": "Small Cap",
-    "industry": NaN,
-    "universe": NaN
-  },
-  {
     "ticker": "LUMN",
     "name": "Lumen Technologies",
     "sector": "Communication Services",
@@ -11354,14 +11354,6 @@
   {
     "ticker": "TFX",
     "name": "Teleflex",
-    "sector": "Health Care",
-    "cap_tier": "Small Cap",
-    "industry": NaN,
-    "universe": NaN
-  },
-  {
-    "ticker": "TGTX",
-    "name": "TG Therapeutics, Inc.",
     "sector": "Health Care",
     "cap_tier": "Small Cap",
     "industry": NaN,
@@ -13819,6 +13811,14 @@
     "ticker": "WFR",
     "name": "WFR",
     "sector": "Unknown",
+    "cap_tier": "Large Cap",
+    "industry": "",
+    "universe": "former"
+  },
+  {
+    "ticker": "WHR",
+    "name": "Whirlpool Corporation",
+    "sector": "Consumer Discretionary",
     "cap_tier": "Large Cap",
     "industry": "",
     "universe": "former"
@@ -16371,6 +16371,14 @@
     "ticker": "WGL",
     "name": "WGL",
     "sector": "Unknown",
+    "cap_tier": "Mid Cap",
+    "industry": "",
+    "universe": "former"
+  },
+  {
+    "ticker": "WHR",
+    "name": "Whirlpool Corporation",
+    "sector": "Consumer Discretionary",
     "cap_tier": "Mid Cap",
     "industry": "",
     "universe": "former"

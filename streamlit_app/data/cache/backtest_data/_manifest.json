@@ -1,9 +1,9 @@
 {
-  "cached_at": "2026-12-24T17:22:42.050152+00:00",
+  "cached_at": "2026-12-25T17:25:15.563198+00:00",
   "data_start": "2008-11-27",
-  "data_end": "2026-12-24",
+  "data_end": "2026-12-25",
   "backtest_start": "2010-01-01",
-  "tickers_count": 1687,
+  "tickers_count": 1688,
   "target_sectors": [
     "Information Technology",
     "Health Care",
@@ -21,7 +21,7 @@
     "Mid Cap",
     "Small Cap"
   ],
-  "pit_with_data": 1662,
+  "pit_with_data": 1663,
   "files": [
     "prices.pkl.gz",
     "fundamentals.pkl.gz",
