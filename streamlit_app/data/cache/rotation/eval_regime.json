@@ -53522,24 +53522,24 @@
         "score": 0.07651441247113877,
         "today_picks": [
           "CENT",
-          "CENTA",
-          "TR",
-          "ADM",
-          "HRL"
+          "ELF",
+          "HRL",
+          "COCO",
+          "VITL"
         ],
-        "picks_at": "2026-12-24T00:00:00"
+        "picks_at": "2026-12-25T00:00:00"
       },
       {
         "sector": "re",
         "score": 0.06709320540572516,
         "today_picks": [
-          "HPP",
-          "MPT",
-          "ABR",
           "RC",
+          "MPT",
+          "HPP",
+          "ABR",
           "GPMT"
         ],
-        "picks_at": "2026-12-24T00:00:00"
+        "picks_at": "2026-12-25T00:00:00"
       },
       {
         "sector": "cd",
@@ -53547,35 +53547,35 @@
         "today_picks": [
           "CAL",
           "DBI",
-          "RH",
-          "DCH",
-          "DAN"
+          "SHOO",
+          "DFH",
+          "FUN"
         ],
-        "picks_at": "2026-12-24T00:00:00"
+        "picks_at": "2026-12-25T00:00:00"
       },
       {
         "sector": "en",
         "score": 0.04831009563298583,
         "today_picks": [
-          "CRC",
-          "NOG",
           "GEOS",
-          "MUR",
-          "RES"
+          "BTU",
+          "CRC",
+          "RES",
+          "NOG"
         ],
-        "picks_at": "2026-12-24T00:00:00"
+        "picks_at": "2026-12-25T00:00:00"
       },
       {
         "sector": "cs",
         "score": -0.008577099744928818,
         "today_picks": [
           "AMCX",
-          "SHEN",
-          "QNST",
           "WB",
-          "PPLI"
+          "PPLI",
+          "MCS",
+          "SHEN"
         ],
-        "picks_at": "2026-12-24T00:00:00"
+        "picks_at": "2026-12-25T00:00:00"
       }
     ],
     "mom_3m": [
@@ -53583,25 +53583,25 @@
         "sector": "en",
         "score": 0.1156195727289131,
         "today_picks": [
-          "CRC",
-          "NOG",
           "GEOS",
-          "MUR",
-          "RES"
+          "BTU",
+          "CRC",
+          "RES",
+          "NOG"
         ],
-        "picks_at": "2026-12-24T00:00:00"
+        "picks_at": "2026-12-25T00:00:00"
       },
       {
         "sector": "hc",
         "score": 0.01944208190589758,
         "today_picks": [
-          "EGRX",
           "ORGO",
+          "EGRX",
           "POM",
           "CHRS",
           "PETS"
         ],
-        "picks_at": "2026-12-24T00:00:00"
+        "picks_at": "2026-12-25T00:00:00"
       },
       {
         "sector": "cd",
@@ -53609,35 +53609,35 @@
         "today_picks": [
           "CAL",
           "DBI",
-          "RH",
-          "DCH",
-          "DAN"
+          "SHOO",
+          "DFH",
+          "FUN"
         ],
-        "picks_at": "2026-12-24T00:00:00"
+        "picks_at": "2026-12-25T00:00:00"
       },
       {
         "sector": "it",
         "score": -0.000268630472101572,
         "today_picks": [
           "ADTN",
+          "CEVA",
           "APPS",
-          "PI",
-          "MXL",
-          "COHU"
+          "AAOI",
+          "PI"
         ],
-        "picks_at": "2026-12-24T00:00:00"
+        "picks_at": "2026-12-25T00:00:00"
       },
       {
         "sector": "re",
         "score": -0.0025553000598814712,
         "today_picks": [
-          "HPP",
-          "MPT",
-          "ABR",
           "RC",
+          "MPT",
+          "HPP",
+          "ABR",
           "GPMT"
         ],
-        "picks_at": "2026-12-24T00:00:00"
+        "picks_at": "2026-12-25T00:00:00"
       }
     ],
     "conf": [
@@ -53645,63 +53645,63 @@
         "sector": "re",
         "score": 0.8,
         "today_picks": [
-          "HPP",
-          "MPT",
-          "ABR",
           "RC",
+          "MPT",
+          "HPP",
+          "ABR",
           "GPMT"
         ],
-        "picks_at": "2026-12-24T00:00:00"
+        "picks_at": "2026-12-25T00:00:00"
       },
       {
         "sector": "cs",
         "score": 0.6,
         "today_picks": [
           "AMCX",
-          "SHEN",
-          "QNST",
           "WB",
-          "PPLI"
+          "PPLI",
+          "MCS",
+          "SHEN"
         ],
-        "picks_at": "2026-12-24T00:00:00"
+        "picks_at": "2026-12-25T00:00:00"
       },
       {
         "sector": "staples",
         "score": 0.6,
         "today_picks": [
           "CENT",
-          "CENTA",
-          "TR",
-          "ADM",
-          "HRL"
+          "ELF",
+          "HRL",
+          "COCO",
+          "VITL"
         ],
-        "picks_at": "2026-12-24T00:00:00"
+        "picks_at": "2026-12-25T00:00:00"
       },
       {
         "sector": "it",
         "score": 0.4,
         "today_picks": [
           "ADTN",
+          "CEVA",
           "APPS",
-          "PI",
-          "MXL",
-          "COHU"
+          "AAOI",
+          "PI"
         ],
-        "picks_at": "2026-12-24T00:00:00"
+        "picks_at": "2026-12-25T00:00:00"
       },
       {
         "sector": "hc",
         "score": 0.4,
         "today_picks": [
-          "EGRX",
           "ORGO",
+          "EGRX",
           "POM",
           "CHRS",
           "PETS"
         ],
-        "picks_at": "2026-12-24T00:00:00"
+        "picks_at": "2026-12-25T00:00:00"
       }
     ]
   },
-  "updated_at": "2026-12-24T01:30:06.816638+00:00"
+  "updated_at": "2026-12-25T01:30:09.302787+00:00"
 }
