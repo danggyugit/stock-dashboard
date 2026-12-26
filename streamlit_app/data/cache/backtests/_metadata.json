@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T19:02:09.335897+00:00",
+  "updated_at": "2026-12-26T19:28:52.088836+00:00",
   "common_config": {
     "cap_tiers": [
       "Large Cap",
@@ -272,7 +272,7 @@
         "Industrials"
       ],
       "success": true,
-      "updated_at": "2026-12-25T17:31:32.370881+00:00"
+      "updated_at": "2026-12-26T19:23:51.496952+00:00"
     },
     "ind_momentum": {
       "name": "Industrials Momentum-Weight (No Cash)",
@@ -281,7 +281,7 @@
         "Industrials"
       ],
       "success": true,
-      "updated_at": "2026-12-25T17:31:33.010270+00:00"
+      "updated_at": "2026-12-26T19:24:38.270205+00:00"
     },
     "ind_invvol": {
       "name": "Industrials Inverse-Vol (No Cash)",
@@ -290,7 +290,7 @@
         "Industrials"
       ],
       "success": true,
-      "updated_at": "2026-12-25T17:31:33.648133+00:00"
+      "updated_at": "2026-12-26T19:25:23.189763+00:00"
     },
     "ind_ensemble": {
       "name": "Industrials Ensemble ML + Inv-Vol",
@@ -299,7 +299,7 @@
         "Industrials"
       ],
       "success": true,
-      "updated_at": "2026-12-25T17:31:34.373895+00:00"
+      "updated_at": "2026-12-26T19:26:53.336282+00:00"
     },
     "ind_regime": {
       "name": "Industrials Inv-Vol + Regime Cash",
@@ -308,7 +308,7 @@
         "Industrials"
       ],
       "success": true,
-      "updated_at": "2026-12-25T17:31:35.700416+00:00"
+      "updated_at": "2026-12-26T19:28:51.977617+00:00"
     },
     "staples_equal": {
       "name": "Consumer Stap. Equal Weight (No Cash)",
