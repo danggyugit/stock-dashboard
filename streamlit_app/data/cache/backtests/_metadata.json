@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T17:32:58.707705+00:00",
+  "updated_at": "2026-12-26T17:48:58.138870+00:00",
   "common_config": {
     "cap_tiers": [
       "Large Cap",
@@ -17,7 +17,7 @@
     "use_mom_filter": false,
     "use_turnover_buffer": true,
     "start": "2010-01-01T00:00:00",
-    "end": "2026-12-25T00:00:00",
+    "end": "2026-12-26T00:00:00",
     "min_test": 5
   },
   "sectors": [
@@ -47,7 +47,7 @@
         "Information Technology"
       ],
       "success": true,
-      "updated_at": "2026-12-25T17:30:44.864448+00:00"
+      "updated_at": "2026-12-26T17:44:07.184544+00:00"
     },
     "it_momentum": {
       "name": "IT Momentum-Weight (No Cash)",
@@ -56,7 +56,7 @@
         "Information Technology"
       ],
       "success": true,
-      "updated_at": "2026-12-25T17:30:45.419400+00:00"
+      "updated_at": "2026-12-26T17:44:51.667051+00:00"
     },
     "it_invvol": {
       "name": "IT Inverse-Vol (No Cash)",
@@ -65,7 +65,7 @@
         "Information Technology"
       ],
       "success": true,
-      "updated_at": "2026-12-25T17:30:45.967290+00:00"
+      "updated_at": "2026-12-26T17:45:35.984524+00:00"
     },
     "it_ensemble": {
       "name": "IT Ensemble ML + Inv-Vol",
@@ -74,7 +74,7 @@
         "Information Technology"
       ],
       "success": true,
-      "updated_at": "2026-12-25T17:30:46.571320+00:00"
+      "updated_at": "2026-12-26T17:47:05.339804+00:00"
     },
     "it_regime": {
       "name": "IT Inv-Vol + Regime Cash",
@@ -83,7 +83,7 @@
         "Information Technology"
       ],
       "success": true,
-      "updated_at": "2026-12-25T17:30:48.467991+00:00"
+      "updated_at": "2026-12-26T17:48:58.047826+00:00"
     },
     "hc_equal": {
       "name": "Health Care Equal Weight (No Cash)",
