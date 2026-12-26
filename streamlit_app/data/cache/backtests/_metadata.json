@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T19:28:52.088836+00:00",
+  "updated_at": "2026-12-26T19:41:05.067998+00:00",
   "common_config": {
     "cap_tiers": [
       "Large Cap",
@@ -317,7 +317,7 @@
         "Consumer Staples"
       ],
       "success": true,
-      "updated_at": "2026-12-25T17:31:39.046781+00:00"
+      "updated_at": "2026-12-26T19:36:23.187631+00:00"
     },
     "staples_momentum": {
       "name": "Consumer Stap. Momentum-Weight (No Cash)",
@@ -326,7 +326,7 @@
         "Consumer Staples"
       ],
       "success": true,
-      "updated_at": "2026-12-25T17:31:39.409179+00:00"
+      "updated_at": "2026-12-26T19:37:06.185662+00:00"
     },
     "staples_invvol": {
       "name": "Consumer Stap. Inverse-Vol (No Cash)",
@@ -335,7 +335,7 @@
         "Consumer Staples"
       ],
       "success": true,
-      "updated_at": "2026-12-25T17:31:39.781851+00:00"
+      "updated_at": "2026-12-26T19:37:50.498544+00:00"
     },
     "staples_ensemble": {
       "name": "Consumer Stap. Ensemble ML + Inv-Vol",
@@ -344,7 +344,7 @@
         "Consumer Staples"
       ],
       "success": true,
-      "updated_at": "2026-12-25T17:31:40.110064+00:00"
+      "updated_at": "2026-12-26T19:39:12.168292+00:00"
     },
     "staples_regime": {
       "name": "Consumer Stap. Inv-Vol + Regime Cash",
@@ -353,7 +353,7 @@
         "Consumer Staples"
       ],
       "success": true,
-      "updated_at": "2026-12-25T17:31:41.140456+00:00"
+      "updated_at": "2026-12-26T19:41:04.975211+00:00"
     },
     "en_equal": {
       "name": "Energy Equal Weight (No Cash)",
