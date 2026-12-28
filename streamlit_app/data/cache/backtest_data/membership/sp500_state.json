@@ -1,7 +1,7 @@
 {
  "table_as_of": "2026-07-19",
  "table_source": "revision",
- "snapshot_as_of": "2026-12-27",
+ "snapshot_as_of": "2026-12-28",
  "snapshot_members": [
   "A",
   "AAPL",
@@ -507,6 +507,6 @@
   "ZBRA",
   "ZTS"
  ],
- "updated_at": "2026-12-26T17:00:06.770232+00:00",
+ "updated_at": "2026-12-27T17:12:00.165087+00:00",
  "rows": 434
 }

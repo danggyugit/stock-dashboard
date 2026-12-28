@@ -3670,5 +3670,605 @@
  "WHR": {
   "name": "Whirlpool Corporation",
   "sector": "Consumer Discretionary"
+ },
+ "AAP": {
+  "name": "Advance Auto Parts Inc.",
+  "sector": "Consumer Discretionary"
+ },
+ "ADT": {
+  "name": "ADT Inc.",
+  "sector": "Industrials"
+ },
+ "AMTM": {
+  "name": "Amentum Holdings, Inc.",
+  "sector": "Industrials"
+ },
+ "BTU": {
+  "name": "Peabody Energy Corporation",
+  "sector": "Energy"
+ },
+ "CE": {
+  "name": "Celanese Corporation",
+  "sector": "Materials"
+ },
+ "COTY": {
+  "name": "Coty Inc.",
+  "sector": "Consumer Staples"
+ },
+ "CPB": {
+  "name": "The Campbell's Company",
+  "sector": "Consumer Staples"
+ },
+ "CZR": {
+  "name": "Caesars Entertainment, Inc.",
+  "sector": "Consumer Discretionary"
+ },
+ "DV": {
+  "name": "DoubleVerify Holdings, Inc.",
+  "sector": "Communication Services"
+ },
+ "DXC": {
+  "name": "DXC Technology Company",
+  "sector": "Information Technology"
+ },
+ "EMN": {
+  "name": "Eastman Chemical Company",
+  "sector": "Materials"
+ },
+ "ENPH": {
+  "name": "Enphase Energy, Inc.",
+  "sector": "Information Technology"
+ },
+ "EPAM": {
+  "name": "EPAM Systems, Inc.",
+  "sector": "Information Technology"
+ },
+ "ETSY": {
+  "name": "Etsy, Inc.",
+  "sector": "Consumer Discretionary"
+ },
+ "FMC": {
+  "name": "FMC Corporation",
+  "sector": "Materials"
+ },
+ "GNW": {
+  "name": "Genworth Financial Inc",
+  "sector": "Financials"
+ },
+ "GT": {
+  "name": "The Goodyear Tire & Rubber Comp",
+  "sector": "Consumer Discretionary"
+ },
+ "HP": {
+  "name": "HP",
+  "sector": "Unknown"
+ },
+ "KMX": {
+  "name": "CarMax Inc",
+  "sector": "Consumer Discretionary"
+ },
+ "KSS": {
+  "name": "Kohl's Corporation",
+  "sector": "Consumer Discretionary"
+ },
+ "LKQ": {
+  "name": "LKQ Corporation",
+  "sector": "Consumer Discretionary"
+ },
+ "LNC": {
+  "name": "Lincoln National Corporation",
+  "sector": "Financials"
+ },
+ "LUMN": {
+  "name": "Lumen Technologies, Inc.",
+  "sector": "Communication Services"
+ },
+ "LW": {
+  "name": "Lamb Weston Holdings, Inc.",
+  "sector": "Consumer Staples"
+ },
+ "MAC": {
+  "name": "Macerich Company (The)",
+  "sector": "Real Estate"
+ },
+ "MBC": {
+  "name": "MBC",
+  "sector": "Unknown"
+ },
+ "MHK": {
+  "name": "Mohawk Industries, Inc.",
+  "sector": "Consumer Discretionary"
+ },
+ "MKTX": {
+  "name": "MarketAxess Holdings, Inc.",
+  "sector": "Financials"
+ },
+ "MMI": {
+  "name": "Marcus & Millichap, Inc.",
+  "sector": "Real Estate"
+ },
+ "MTCH": {
+  "name": "Match Group, Inc.",
+  "sector": "Communication Services"
+ },
+ "NAVI": {
+  "name": "Navient Holdings, Inc.",
+  "sector": "Financials"
+ },
+ "NE": {
+  "name": "Noble Corporation plc A",
+  "sector": "Energy"
+ },
+ "NWL": {
+  "name": "Newell Brands Inc.",
+  "sector": "Consumer Staples"
+ },
+ "OGN": {
+  "name": "OGN",
+  "sector": "Unknown"
+ },
+ "OI": {
+  "name": "O-I Glass, Inc.",
+  "sector": "Consumer Discretionary"
+ },
+ "PBI": {
+  "name": "Pitney Bowes Inc.",
+  "sector": "Industrials"
+ },
+ "PENN": {
+  "name": "PENN Entertainment, Inc.",
+  "sector": "Consumer Discretionary"
+ },
+ "POOL": {
+  "name": "Pool Corporation",
+  "sector": "Industrials"
+ },
+ "PRGO": {
+  "name": "Perrigo Company plc",
+  "sector": "Health Care"
+ },
+ "RHI": {
+  "name": "Robert Half Inc.",
+  "sector": "Industrials"
+ },
+ "SEDG": {
+  "name": "SEDG",
+  "sector": "Unknown"
+ },
+ "SIG": {
+  "name": "Signet Jewelers Limited",
+  "sector": "Consumer Discretionary"
+ },
+ "SLG": {
+  "name": "SL Green Realty Corp",
+  "sector": "Real Estate"
+ },
+ "TDC": {
+  "name": "Teradata Corporation",
+  "sector": "Information Technology"
+ },
+ "TFX": {
+  "name": "Teleflex Incorporated",
+  "sector": "Health Care"
+ },
+ "TRIP": {
+  "name": "TripAdvisor, Inc.",
+  "sector": "Consumer Discretionary"
+ },
+ "UA": {
+  "name": "Under Armour, Inc.",
+  "sector": "Consumer Discretionary"
+ },
+ "UAA": {
+  "name": "Under Armour, Inc.",
+  "sector": "Consumer Discretionary"
+ },
+ "URBN": {
+  "name": "Urban Outfitters, Inc.",
+  "sector": "Consumer Discretionary"
+ },
+ "WU": {
+  "name": "Western Union Company (The)",
+  "sector": "Financials"
+ },
+ "ACHC": {
+  "name": "Acadia Healthcare Company, Inc.",
+  "sector": "Health Care"
+ },
+ "ACIW": {
+  "name": "ACI Worldwide, Inc.",
+  "sector": "Information Technology"
+ },
+ "ADNT": {
+  "name": "Adient plc",
+  "sector": "Consumer Discretionary"
+ },
+ "AEO": {
+  "name": "AEO",
+  "sector": "Unknown"
+ },
+ "AZTA": {
+  "name": "Azenta, Inc.",
+  "sector": "Health Care"
+ },
+ "BFH": {
+  "name": "Bread Financial Holdings, Inc.",
+  "sector": "Financials"
+ },
+ "BGC": {
+  "name": "BGC Group, Inc.",
+  "sector": "Financials"
+ },
+ "BLKB": {
+  "name": "Blackbaud, Inc.",
+  "sector": "Information Technology"
+ },
+ "BOH": {
+  "name": "Bank of Hawaii Corporation",
+  "sector": "Financials"
+ },
+ "CAKE": {
+  "name": "The Cheesecake Factory Incorpor",
+  "sector": "Consumer Discretionary"
+ },
+ "CALX": {
+  "name": "Calix, Inc",
+  "sector": "Information Technology"
+ },
+ "CATY": {
+  "name": "CATY",
+  "sector": "Unknown"
+ },
+ "CBRL": {
+  "name": "Cracker Barrel Old Country Stor",
+  "sector": "Consumer Discretionary"
+ },
+ "CC": {
+  "name": "Chemours Company (The)",
+  "sector": "Materials"
+ },
+ "CNK": {
+  "name": "Cinemark Holdings Inc Cinemark ",
+  "sector": "Communication Services"
+ },
+ "CNXC": {
+  "name": "CNXC",
+  "sector": "Unknown"
+ },
+ "CRC": {
+  "name": "California Resources Corporatio",
+  "sector": "Energy"
+ },
+ "CRI": {
+  "name": "Carter's, Inc.",
+  "sector": "Consumer Discretionary"
+ },
+ "CRK": {
+  "name": "Comstock Resources, Inc.",
+  "sector": "Energy"
+ },
+ "CXW": {
+  "name": "CoreCivic, Inc.",
+  "sector": "Industrials"
+ },
+ "DAN": {
+  "name": "Dana Incorporated",
+  "sector": "Consumer Discretionary"
+ },
+ "DBD": {
+  "name": "Diebold Nixdorf Incorporated",
+  "sector": "Information Technology"
+ },
+ "DEI": {
+  "name": "Douglas Emmett, Inc.",
+  "sector": "Real Estate"
+ },
+ "DLX": {
+  "name": "DLX",
+  "sector": "Unknown"
+ },
+ "DNOW": {
+  "name": "DNOW Inc.",
+  "sector": "Industrials"
+ },
+ "ENOV": {
+  "name": "Enovis Corporation",
+  "sector": "Health Care"
+ },
+ "ENR": {
+  "name": "Energizer Holdings, Inc.",
+  "sector": "Industrials"
+ },
+ "EPC": {
+  "name": "Edgewell Personal Care Company",
+  "sector": "Consumer Staples"
+ },
+ "ESI": {
+  "name": "Element Solutions Inc.",
+  "sector": "Materials"
+ },
+ "FLO": {
+  "name": "Flowers Foods, Inc.",
+  "sector": "Consumer Staples"
+ },
+ "FOXF": {
+  "name": "FOXF",
+  "sector": "Unknown"
+ },
+ "FULT": {
+  "name": "Fulton Financial Corporation",
+  "sector": "Financials"
+ },
+ "GEO": {
+  "name": "Geo Group Inc (The) REIT",
+  "sector": "Industrials"
+ },
+ "GO": {
+  "name": "Grocery Outlet Holding Corp.",
+  "sector": "Consumer Staples"
+ },
+ "GPOR": {
+  "name": "Gulfport Energy Corporation",
+  "sector": "Energy"
+ },
+ "GTM": {
+  "name": "ZoomInfo Technologies Inc.",
+  "sector": "Information Technology"
+ },
+ "GVA": {
+  "name": "Granite Construction Incorporat",
+  "sector": "Industrials"
+ },
+ "HCSG": {
+  "name": "Healthcare Services Group, Inc.",
+  "sector": "Health Care"
+ },
+ "HE": {
+  "name": "HE",
+  "sector": "Unknown"
+ },
+ "HIW": {
+  "name": "Highwoods Properties, Inc.",
+  "sector": "Real Estate"
+ },
+ "HNI": {
+  "name": "HNI Corporation",
+  "sector": "Consumer Discretionary"
+ },
+ "IART": {
+  "name": "Integra LifeSciences Holdings C",
+  "sector": "Health Care"
+ },
+ "ICUI": {
+  "name": "ICU Medical, Inc.",
+  "sector": "Health Care"
+ },
+ "IRDM": {
+  "name": "Iridium Communications Inc",
+  "sector": "Communication Services"
+ },
+ "JBGS": {
+  "name": "JBG SMITH Properties",
+  "sector": "Real Estate"
+ },
+ "JBLU": {
+  "name": "JetBlue Airways Corporation",
+  "sector": "Industrials"
+ },
+ "KBR": {
+  "name": "KBR",
+  "sector": "Unknown"
+ },
+ "KFY": {
+  "name": "Korn Ferry",
+  "sector": "Industrials"
+ },
+ "KMPR": {
+  "name": "Kemper Corporation",
+  "sector": "Financials"
+ },
+ "KMT": {
+  "name": "Kennametal Inc.",
+  "sector": "Industrials"
+ },
+ "KN": {
+  "name": "Knowles Corporation",
+  "sector": "Information Technology"
+ },
+ "LGND": {
+  "name": "Ligand Pharmaceuticals Incorpor",
+  "sector": "Health Care"
+ },
+ "MAN": {
+  "name": "ManpowerGroup",
+  "sector": "Industrials"
+ },
+ "MATW": {
+  "name": "MATW",
+  "sector": "Unknown"
+ },
+ "MATX": {
+  "name": "Matson, Inc.",
+  "sector": "Industrials"
+ },
+ "MCY": {
+  "name": "Mercury General Corporation",
+  "sector": "Financials"
+ },
+ "MD": {
+  "name": "Pediatrix Medical Group, Inc.",
+  "sector": "Health Care"
+ },
+ "MDU": {
+  "name": "MDU Resources Group, Inc.",
+  "sector": "Utilities"
+ },
+ "MLKN": {
+  "name": "MillerKnoll, Inc.",
+  "sector": "Consumer Discretionary"
+ },
+ "MRCY": {
+  "name": "Mercury Systems Inc",
+  "sector": "Industrials"
+ },
+ "MTX": {
+  "name": "Minerals Technologies Inc.",
+  "sector": "Materials"
+ },
+ "NEOG": {
+  "name": "NEOG",
+  "sector": "Unknown"
+ },
+ "NGVT": {
+  "name": "Ingevity Corporation",
+  "sector": "Materials"
+ },
+ "NOG": {
+  "name": "Northern Oil and Gas, Inc.",
+  "sector": "Energy"
+ },
+ "NSP": {
+  "name": "Insperity, Inc.",
+  "sector": "Industrials"
+ },
+ "NTCT": {
+  "name": "NetScout Systems, Inc.",
+  "sector": "Information Technology"
+ },
+ "OII": {
+  "name": "Oceaneering International, Inc.",
+  "sector": "Energy"
+ },
+ "OMCL": {
+  "name": "Omnicell, Inc.",
+  "sector": "Health Care"
+ },
+ "PBH": {
+  "name": "Prestige Consumer Healthcare In",
+  "sector": "Health Care"
+ },
+ "PEB": {
+  "name": "Pebblebrook Hotel Trust",
+  "sector": "Real Estate"
+ },
+ "PGNY": {
+  "name": "PGNY",
+  "sector": "Unknown"
+ },
+ "POWI": {
+  "name": "Power Integrations, Inc.",
+  "sector": "Information Technology"
+ },
+ "PRG": {
+  "name": "PROG Holdings, Inc.",
+  "sector": "Industrials"
+ },
+ "PTEN": {
+  "name": "Patterson-UTI Energy, Inc.",
+  "sector": "Energy"
+ },
+ "PZZA": {
+  "name": "Papa John's International, Inc.",
+  "sector": "Consumer Discretionary"
+ },
+ "QDEL": {
+  "name": "QuidelOrtho Corporation",
+  "sector": "Health Care"
+ },
+ "REZI": {
+  "name": "Resideo Technologies, Inc.",
+  "sector": "Industrials"
+ },
+ "RUN": {
+  "name": "Sunrun Inc.",
+  "sector": "Information Technology"
+ },
+ "RXO": {
+  "name": "RXO, Inc.",
+  "sector": "Industrials"
+ },
+ "SABR": {
+  "name": "Sabre Corporation",
+  "sector": "Information Technology"
+ },
+ "SBH": {
+  "name": "Sally Beauty Holdings, Inc. (Na",
+  "sector": "Consumer Discretionary"
+ },
+ "SCHL": {
+  "name": "Scholastic Corporation",
+  "sector": "Communication Services"
+ },
+ "SKT": {
+  "name": "Tanger Inc.",
+  "sector": "Real Estate"
+ },
+ "SM": {
+  "name": "SM Energy Company",
+  "sector": "Energy"
+ },
+ "SRPT": {
+  "name": "Sarepta Therapeutics, Inc.",
+  "sector": "Health Care"
+ },
+ "STAA": {
+  "name": "STAAR Surgical Company",
+  "sector": "Health Care"
+ },
+ "STRA": {
+  "name": "Strategic Education, Inc.",
+  "sector": "Consumer Staples"
+ },
+ "SXT": {
+  "name": "Sensient Technologies Corporati",
+  "sector": "Materials"
+ },
+ "TDS": {
+  "name": "TDS",
+  "sector": "Unknown"
+ },
+ "TNDM": {
+  "name": "Tandem Diabetes Care, Inc.",
+  "sector": "Health Care"
+ },
+ "TR": {
+  "name": "Tootsie Roll Industries, Inc.",
+  "sector": "Consumer Staples"
+ },
+ "TRMK": {
+  "name": "Trustmark Corporation",
+  "sector": "Financials"
+ },
+ "TRN": {
+  "name": "Trinity Industries, Inc.",
+  "sector": "Industrials"
+ },
+ "UE": {
+  "name": "Urban Edge Properties",
+  "sector": "Real Estate"
+ },
+ "UNFI": {
+  "name": "United Natural Foods, Inc.",
+  "sector": "Consumer Staples"
+ },
+ "UNIT": {
+  "name": "Uniti Group Inc.",
+  "sector": "Real Estate"
+ },
+ "UVV": {
+  "name": "Universal Corporation",
+  "sector": "Consumer Staples"
+ },
+ "VAC": {
+  "name": "Marriott Vacations Worldwide Co",
+  "sector": "Consumer Discretionary"
+ },
+ "VSAT": {
+  "name": "ViaSat, Inc.",
+  "sector": "Information Technology"
+ },
+ "VSH": {
+  "name": "Vishay Intertechnology, Inc.",
+  "sector": "Information Technology"
  }
 }
